@@ -126,7 +126,7 @@ body.noguide #guide{display:none}
 <div id="pack"><div class="box">
   <div class="hdr"><h2>Pacote de publicação</h2><button class="btn" id="cpack">Fechar (Esc)</button></div>
 
-  <h3>Títulos (escolha 1)</h3><ol><li><b>O Jarvis do Homem de Ferro Já Dá Pra Criar no Celular</b><br><span class="muted">Recomendado: o filme puxa curiosidade de quem não é de tecnologia; 'no celular' diz que é simples.</span></li><li><b>Criei um Jarvis com Claude: Falo e Ele Faz</b><br><span class="muted">Só usar depois de gravar as 3 ações funcionando.</span></li><li><b>Jarvis com Claude: Como Criar o Seu Sem Programar</b><br><span class="muted">Linguagem de busca.</span></li><li><b>Thumb A: EU FALO, ELE FAZ</b><br><span class="muted">Você falando no celular, ondas de voz e um holograma azul genérico. Sem armadura, máscara ou logo da Marvel.</span></li><li><b>Thumb B: MEU JARVIS</b><br><span class="muted">Rosto + círculo de luz azul original.</span></li></ol><h3>Descrição <button class="btn copy" data-copy="desc">Copiar</button></h3><pre id="desc"></pre><p class="muted">Capítulos estimados pela fala (155 palavras/min). Ajuste pelos tempos reais depois da edição.</p><h3>Comentário fixado <button class="btn copy" data-copy="pin">Copiar</button></h3><pre id="pin"></pre><table id="fontes" style="display:none"></table><div class="warn"><b>Antes de gravar:</b> Teste as 3 ações antes de gravar e só mantenha na fala o que funcionar. Nada de cena, áudio ou pôster do filme. Cubra nomes e e-mails.</div><h3>Atalhos do teleprompter</h3>
+  <h3>Títulos (escolha 1)</h3><ol><li><b>O Jarvis do Homem de Ferro Já Existe? Testei no Claude</b><br><span class="muted">Recomendado: pergunta + filme + ferramenta. Exige as demos gravadas de verdade.</span></li><li><b>Jarvis com Claude: Os 4 Níveis Que Quase Ninguém Usa</b><br><span class="muted">Lista, segura retenção.</span></li><li><b>A IA Parou de Responder e Começou a Fazer</b><br><span class="muted">Mais reflexivo, para teste A/B.</span></li><li><b>Thumb A: ELE FAZ SOZINHO</b><br><span class="muted">Rosto + celular + holograma azul original, sem nada da Marvel.</span></li><li><b>Thumb B: NÍVEL 4</b><br><span class="muted">Rosto + quatro degraus, o último aceso.</span></li></ol><h3>Descrição <button class="btn copy" data-copy="desc">Copiar</button></h3><pre id="desc"></pre><p class="muted">Capítulos estimados pela fala (155 palavras/min). Ajuste pelos tempos reais depois da edição.</p><h3>Comentário fixado <button class="btn copy" data-copy="pin">Copiar</button></h3><pre id="pin"></pre><table id="fontes" style="display:none"></table><div class="warn"><b>Antes de gravar:</b> Grave as demos antes; corte o que não funcionar. A parte “Para onde a gente vai” é opinião escrita por mim: fale só o que você concorda. Nada de cena ou áudio do filme.</div><h3>Atalhos do teleprompter</h3>
   <p class="muted">Espaço: rolar/pausar · ↑ ↓ velocidade · = − fonte · ← → capítulo anterior/próximo · 1–9 pula pro capítulo · C marcações · M espelho · L capítulos · G linha de leitura · P pacote · Home volta ao início</p>
 </div></div>
 
@@ -135,234 +135,338 @@ const D = {};
 
 const R = [
  {
-  "cap": "Jarvis, o que eu tenho hoje?",
-  "goal": "Prova em 5 s: você falando com o Claude no celular e ele respondendo. Grave de verdade, sem encenar.",
+  "cap": "Jarvis",
+  "goal": "Prova em 5 s, pergunta plantada antes de 0:40. Demo real.",
   "it": [
    [
     "c",
     "tela",
-    "0:00 · GRAVAÇÃO REAL · celular na mão, modo de voz do Claude aberto"
+    "0:00 · GRAVAÇÃO REAL · celular, modo de voz"
    ],
    [
     "s",
-    "“Claude, o que eu tenho na agenda hoje, e quem está esperando resposta minha?”"
+    "“Claude, o que eu prometi pra alguém essa semana e ainda não entreguei?”"
    ],
    [
     "c",
     "tela",
-    "deixe a resposta dele tocar por uns 6 segundos, com o áudio original"
+    "deixe a resposta tocar por uns 8 segundos (cubra nomes)"
    ],
    [
     "s",
-    "Lembra do <em>Homem de Ferro</em>? O Tony Stark fala “Jarvis”, pede uma coisa, e a coisa acontece."
+    "Essa pergunta eu não consigo responder de cabeça. Ele foi no meu e-mail e na minha agenda e <em>descobriu</em>."
    ],
    [
     "s",
-    "Durante anos isso foi efeito de cinema. Hoje dá pra montar uma versão disso no seu celular, <em>sem programar</em>."
+    "Todo mundo que viu <em>Homem de Ferro</em> quis isso: o Tony Stark fala “Jarvis”, e a coisa acontece."
    ],
    [
     "s",
-    "Eu vou conversar com ele e mandar ele fazer três coisas na sua frente. E no fim te mostro a única coisa que o Jarvis do Stark faz e o seu <em>não deve</em> fazer."
+    "Hoje eu vou te mostrar quatro níveis de um Jarvis de verdade, o que as pesquisas dizem sobre a velocidade disso, e pra onde eu acho que a gente está indo. No final tem uma pergunta que me incomoda."
    ]
   ]
  },
  {
-  "cap": "O que o Jarvis do filme tem",
-  "goal": "Traduzir o filme pra três peças. Animação própria, nunca cena, fala ou pôster do filme.",
+  "cap": "De responder para fazer",
+  "goal": "A tese. Uma analogia e um contraste.",
   "it": [
    [
     "c",
     "tela",
-    "ANIMAÇÃO ORIGINAL · um holograma com três peças se encaixando: OUVIDO E VOZ · CÉREBRO · MÃOS. Não usar imagem do filme (dá reivindicação de direitos autorais)."
+    "ANIMAÇÃO · três fases: 1 PERGUNTA E RESPOSTA · 2 AJUDA A FAZER · 3 FAZ E TE MOSTRA"
    ],
    [
     "s",
-    "Repara que o Jarvis tem três coisas. Ele <em>ouve e fala</em>. Ele <em>pensa</em>. E ele tem <em>mãos</em>: ele mexe nas coisas do Stark."
+    "Até pouco tempo, a gente usava inteligência artificial como um <em>Google que conversa</em>. Você pergunta, ela responde, e o trabalho continua sendo seu."
    ],
    [
     "s",
-    "Conversar com IA muita gente já conversa. O que muda o jogo são as mãos."
+    "Depois veio o copiloto: ela ajuda enquanto você faz."
    ],
    [
     "s",
-    "No nosso caso, a voz é o modo de voz do Claude. O cérebro é o Claude. E as mãos são os <em>conectores</em>: você liga o seu e-mail, a sua agenda, os seus documentos."
+    "Agora está começando a terceira fase. Você diz o <em>resultado</em> que quer, ela faz o caminho, e volta pra você aprovar."
+   ],
+   [
+    "s",
+    "É a diferença entre ter um manual e ter um <em>assistente</em>. E o Jarvis do filme sempre foi o terceiro."
    ]
   ]
  },
  {
-  "cap": "Ligando as mãos",
-  "goal": "1ª ação prática. Mostrar a tela do celular, um toque por vez.",
-  "it": [
-   [
-    "c",
-    "tela",
-    "GRAVAÇÃO · configurações › conectores › conectar Gmail, Google Agenda e Google Docs"
-   ],
-   [
-    "s",
-    "Abre o Claude, vai em <em>conectores</em>, e liga o Gmail e a Agenda. É o login da sua conta Google."
-   ],
-   [
-    "s",
-    "No plano grátis dá pra ligar <em>um</em> conector. Pra ligar mais de um, precisa do plano pago."
-   ],
-   [
-    "s",
-    "Depois é só abrir o modo de voz. Português está lá, ainda em fase de teste, então às vezes ele tropeça num nome."
-   ],
-   [
-    "c",
-    "tela",
-    "CARD · Modo de voz: todos os planos · português em beta · Grátis = 1 conector · Fonte: Claude Help Center"
-   ]
-  ]
- },
- {
-  "cap": "Ação 1: a manhã",
-  "goal": "Demo real. Falar o pedido como se fala com uma pessoa.",
+  "cap": "A velocidade disso",
+  "goal": "Os dados. Um card por número, com a ressalva dita em voz alta.",
   "it": [
    [
     "c",
     "lt",
-    "AÇÃO 1 · O BRIEFING DA MANHÃ"
+    "O QUE AS PESQUISAS MOSTRAM"
    ],
    [
     "s",
-    "Primeira. Eu acordo e falo assim:"
-   ],
-   [
-    "s",
-    "“Me conta o meu dia. Quais reuniões eu tenho, e o que chegou de importante no e-mail desde ontem?”"
+    "E não é impressão. Tem um laboratório chamado METR que mede uma coisa muito específica: qual o <em>tamanho da tarefa</em> que uma IA consegue terminar sozinha, medido em tempo de um profissional humano, acertando metade das vezes."
    ],
    [
     "c",
     "tela",
-    "GRAVAÇÃO REAL com a resposta (cubra nomes e e-mails)"
+    "CARD · METR · o tamanho da tarefa dobrava a cada ~7 meses (2019–2025); desde 2023, a cada ~4 meses · metr.org, jan/2026"
    ],
    [
     "s",
-    "Isso eu fazia abrindo aplicativo por aplicativo. Agora eu pergunto <em>enquanto tomo café</em>."
+    "Entre 2019 e 2025, esse tamanho dobrava a cada sete meses, mais ou menos. Olhando só de 2023 pra cá, dobra a cada <em>quatro</em>."
+   ],
+   [
+    "s",
+    "Com a ressalva: eles medem principalmente tarefa de programação e tecnologia, e metade das vezes ainda significa errar a outra metade."
+   ],
+   [
+    "s",
+    "O segundo número é o preço. A universidade de Stanford mostrou que o custo de usar uma IA do nível do ChatGPT de 2022 caiu mais de <em>duzentas e oitenta vezes</em> em menos de dois anos."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · custo de uso no nível GPT-3.5 caiu mais de 280× entre nov/2022 e out/2024 · Stanford AI Index 2025"
+   ],
+   [
+    "s",
+    "Junta as duas curvas: ela faz tarefas cada vez <em>maiores</em>, por um preço cada vez <em>menor</em>. É por isso que o Jarvis saiu do cinema."
+   ],
+   [
+    "s",
+    "Mas olha esse terceiro dado, que quase ninguém fala. A Anthropic analisou um milhão de conversas no Claude: em cinquenta e dois por cento, a pessoa estava usando a IA <em>junto</em> com ela, aprendendo e revisando. Em quarenta e cinco, mandando fazer."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · Claude.ai: 52% colaboração × 45% automação · Anthropic Economic Index, jan/2026 (dados de nov/2025)"
+   ],
+   [
+    "s",
+    "Ou seja, a ferramenta já faz muita coisa. A maioria ainda está aprendendo a <em>delegar</em>. E delegar é o que os quatro níveis ensinam."
    ]
   ]
  },
  {
-  "cap": "Ação 2: a resposta",
-  "goal": "Mostrar ele agindo: rascunho no Gmail. Testar antes de gravar.",
+  "cap": "Nível 1: ele lê sua vida",
+  "goal": "Conectores + pergunta que cruza fontes.",
   "it": [
    [
     "c",
     "lt",
-    "AÇÃO 2 · RESPONDER SEM DIGITAR"
-   ],
-   [
-    "s",
-    "Segunda. Agora ele usa as mãos."
-   ],
-   [
-    "s",
-    "“Escreve um rascunho de resposta pra esse último e-mail, dizendo que eu topo a reunião e sugerindo quinta à tarde.”"
+    "NÍVEL 1 · ENXERGAR"
    ],
    [
     "c",
     "tela",
-    "GRAVAÇÃO · abrir o Gmail e mostrar o rascunho lá dentro. Se na voz não criar, fazer por texto e dizer isso em voz alta."
+    "GRAVAÇÃO · conectores › Gmail e Google Agenda (grátis permite 1; para os dois, plano pago)"
    ],
    [
     "s",
-    "Abro o Gmail, e o rascunho está lá. Eu leio, ajusto uma palavra e mando. <em>Quem aperta enviar sou eu</em>."
+    "Nível um. Você conecta o e-mail e a agenda. E aqui está o erro de quase todo mundo: perguntar coisa que o aplicativo já responde, tipo “qual minha próxima reunião”."
+   ],
+   [
+    "s",
+    "Faz pergunta que <em>cruza informação</em>. “Quem está esperando resposta minha há mais de três dias?” “Qual reunião dessa semana não precisava existir?”"
+   ],
+   [
+    "c",
+    "tela",
+    "GRAVAÇÃO REAL das duas perguntas"
+   ],
+   [
+    "s",
+    "[COMENTE O QUE TE SURPREENDEU NA RESPOSTA]"
    ]
   ]
  },
  {
-  "cap": "Ação 3: a agenda",
-  "goal": "Terceira ação visível + 'uau'. Depois a isca.",
+  "cap": "Nível 2: ele prepara",
+  "goal": "Demo do dossiê: várias etapas num pedido só.",
   "it": [
    [
     "c",
     "lt",
-    "AÇÃO 3 · MARCAR NA AGENDA"
+    "NÍVEL 2 · PREPARAR"
    ],
    [
     "s",
-    "Terceira. “Acha um horário livre na quinta à tarde e marca uma reunião de trinta minutos.”"
+    "Nível dois é onde começa a parecer filme. Um pedido só, com várias etapas:"
    ],
    [
     "c",
     "tela",
-    "GRAVAÇÃO · evento aparecendo na Agenda"
+    "PEDIDO NA TELA · “Tenho reunião às 15h. Leia o histórico de e-mails com essa pessoa, pesquise a empresa, e me entregue uma página: o que ela quer, o que eu prometi, três perguntas e o que pode fazer essa conversa dar errado.”"
+   ],
+   [
+    "c",
+    "tela",
+    "GRAVAÇÃO · resultado na tela, rolando devagar"
    ],
    [
     "s",
-    "Três pedidos, falando. Sem abrir planilha, sem digitar. É aqui que a ficha cai."
+    "Repara no último item: <em>o que pode dar errado</em>. Eu não quero um puxa-saco. Quero um conselheiro."
    ],
    [
     "s",
-    "Se você quer os pedidos que eu usei, comenta <em>JARVIS</em> que eu te mando."
+    "Um assistente bom te entrega a informação. Um ótimo te avisa da armadilha."
    ]
   ]
  },
  {
-  "cap": "A armadura: ele trabalha sozinho",
-  "goal": "Virada: tarefas agendadas. Escalada do filme (a armadura).",
+  "cap": "Nível 3: ele age",
+  "goal": "Claude no Chrome: clica e preenche. Plano pago, com aprovação.",
+  "it": [
+   [
+    "c",
+    "lt",
+    "NÍVEL 3 · AGIR"
+   ],
+   [
+    "s",
+    "Nível três: ele coloca a mão. Com a extensão do Claude no Chrome, que é dos planos pagos, ele <em>abre site, clica e preenche</em> formulário."
+   ],
+   [
+    "c",
+    "tela",
+    "GRAVAÇÃO REAL · Claude no Chrome: “Visite o site de 3 concorrentes, veja o que cada um oferece e por quanto, e monte uma tabela. Onde não houver preço, escreva que não informa.”"
+   ],
+   [
+    "s",
+    "Olha o cursor andando sozinho. Isso um estagiário levaria uma tarde."
+   ],
+   [
+    "c",
+    "tela",
+    "acelere a gravação e mostre o tempo real no canto"
+   ],
+   [
+    "s",
+    "E repara que ele <em>para e pede licença</em>. Comprar e criar conta, por exemplo, ele não faz. E eu deixo a aprovação manual ligada."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · Claude no Chrome: planos pagos; compras e criação de contas são bloqueadas · Claude Help Center"
+   ],
+   [
+    "s",
+    "Se quiser os pedidos que estou usando, comenta <em>JARVIS</em>."
+   ]
+  ]
+ },
+ {
+  "cap": "Nível 4: ele chega trabalhando",
+  "goal": "Tarefa agendada: o chefe de gabinete.",
+  "it": [
+   [
+    "c",
+    "lt",
+    "NÍVEL 4 · ANTECIPAR"
+   ],
+   [
+    "s",
+    "Nível quatro é quando você <em>para de chamar</em>. Você escreve o pedido uma vez e agenda."
+   ],
+   [
+    "c",
+    "tela",
+    "PEDIDO NA TELA · “Todo dia às 7h: minhas reuniões, quem espera resposta, o que vence hoje, e a UMA coisa que eu não posso deixar passar.”"
+   ],
+   [
+    "s",
+    "Todo dia às sete, está pronto. Roda na nuvem, mesmo com o computador desligado, nos planos pagos."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · tarefas agendadas rodam remotamente · as que usam arquivos locais ou o Chrome precisam do computador ligado · Claude Help Center"
+   ],
+   [
+    "s",
+    "Só não confunde: o que usa o Chrome ou um arquivo do seu computador precisa dele ligado."
+   ]
+  ]
+ },
+ {
+  "cap": "O pedido em 4 partes",
+  "goal": "Ferramenta para o espectador levar.",
   "it": [
    [
     "c",
     "tela",
-    "ANIMAÇÃO ORIGINAL · relógio 7h, painel acendendo sozinho"
+    "CARD · C contexto · A ação · F freio · E entrega"
    ],
    [
     "s",
-    "Só que o Stark nem sempre precisa pedir. O Jarvis avisa antes."
+    "Pra qualquer nível, usa o <em>CAFÉ</em>. <em>Contexto</em>: quem você é e o que está acontecendo. <em>Ação</em>: o que fazer, passo a passo. <em>Freio</em>: o que ele não pode fazer sem te perguntar. <em>Entrega</em>: em que formato você quer receber."
    ],
    [
     "s",
-    "Dá pra fazer isso com <em>tarefa agendada</em>: você deixa o pedido escrito uma vez, e todo dia às sete ele prepara o resumo, mesmo com o computador fechado. Nos planos pagos, e ainda em fase de teste."
-   ],
-   [
-    "s",
-    "A diferença é essa: um você chama. O outro <em>já chegou trabalhando</em>."
+    "Quase todo mundo escreve só a ação. O <em>freio</em> é o que separa assistente de acidente."
    ]
   ]
  },
  {
-  "cap": "O que o seu Jarvis não faz",
-  "goal": "Fecha o open loop.",
+  "cap": "Para onde a gente vai",
+  "goal": "Reflexão. É opinião: ajuste com a sua voz.",
   "it": [
    [
     "c",
     "corte",
-    "ROSTO · corte seco, tom sério"
+    "ROSTO · câmera fechada, sem música"
    ],
    [
     "s",
-    "E a coisa que o do filme faz e o seu não deve fazer: <em>agir sem perguntar</em>."
+    "Agora, o que eu penso disso tudo."
    ],
    [
     "s",
-    "Pagar, apagar, mandar mensagem pra cliente em massa. Isso passa por você. O Stark tem roteirista pra consertar o erro. Você tem só o seu cliente."
+    "Se a tarefa que a máquina termina sozinha continuar crescendo nesse ritmo, o que hoje é pedir um resumo pode virar pedir um <em>projeto</em>. Não sei em quanto tempo, e desconfia de quem diz que sabe."
+   ],
+   [
+    "s",
+    "A Sequoia, um dos maiores fundos do mundo, aposta que a próxima empresa de um trilhão vai vender o <em>trabalho feito</em>, e não o programa. Pela conta deles, pra cada dólar gasto em software, seis são gastos em serviço."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · “para cada US$ 1 em software, US$ 6 em serviços” (estimativa do fundo) · Sequoia, “Services: The New Software”, 2026"
+   ],
+   [
+    "s",
+    "Se isso for verdade, o emprego não some de um dia pro outro. O que muda primeiro é <em>o que vale dinheiro</em>. Executar fica barato. Decidir o que fazer, assumir a responsabilidade e cuidar de gente fica caro."
+   ],
+   [
+    "s",
+    "E a pergunta que me incomoda é essa: se uma máquina fizer a sua tarefa, <em>o que sobra é o que você queria estar fazendo?</em>"
+   ],
+   [
+    "s",
+    "Me responde nos comentários. Eu quero muito ler."
    ]
   ]
  },
  {
-  "cap": "Dá pra vender",
-  "goal": "Eixo do canal + Start + ponte.",
+  "cap": "Como ganhar dinheiro com isso",
+  "goal": "Critérios práticos + Start + ponte.",
   "it": [
    [
     "s",
-    "Agora pensa: quantos donos de empresa você conhece que adorariam falar com o celular e ver o dia organizado? Esse é o serviço."
+    "E se você quer transformar isso em negócio, não venda “um Jarvis”. Venda <em>um resultado</em>."
    ],
    [
     "c",
-    "corte",
-    "ROSTO · tom pessoal"
+    "tela",
+    "CARD · 3 PERGUNTAS: a empresa já paga por isso? · se repete toda semana? · dá pra conferir se ficou certo?"
    ],
    [
     "s",
-    "Se você quer vender isso e não quer fazer sozinho, eu criei a <em>Demanda Start</em>: aulas de como criar, vender e entregar agentes de IA, comunidade e materiais prontos."
+    "Três perguntas. A empresa já paga alguém pra isso? Se repete toda semana? E dá pra conferir se ficou certo? Três sins, você tem um serviço."
    ],
    [
     "s",
-    "É um ano de acesso, em até doze vezes de <em>noventa e nove e cinquenta e oito</em>. O link está aqui embaixo."
+    "Pra não fazer isso sozinho, eu criei a <em>Demanda Start</em>: aulas, comunidade e materiais pra criar, vender e entregar agentes de IA. Um ano de acesso, em até doze vezes de <em>noventa e nove e cinquenta e oito</em>."
    ],
    [
     "c",
@@ -376,12 +480,12 @@ const R = [
    ],
    [
     "s",
-    "O Jarvis organiza o seu dia. O próximo passo é colocar uma IA pra <em>cobrar quem está te devendo</em>. É esse vídeo aqui."
+    "E o primeiro resultado que eu venderia é o que traz dinheiro parado de volta: o agente de cobrança. É esse vídeo aqui."
    ],
    [
     "c",
     "tela",
-    "END CARD · próximo vídeo por 15 s [link]"
+    "END CARD · 15 s [link]"
    ]
   ]
  }
@@ -421,9 +525,17 @@ const SKILL="https://demandainfinita.com/skill/", CAL="https://cal.com/igor-migu
 const chapters = R.map((b,i)=>`${i===0?"00:00":fmt(starts[i]).padStart(5,"0")} ${b.cap}`).join("\n");
 const fontes = Object.entries(D).filter(([,d])=>d.url).map(([,d])=>`• ${d.big} — ${d.fonte}: ${d.url}`).join("\n");
 document.getElementById("desc").textContent =
-`Falei com o Claude e ele leu meu dia, respondeu e-mail e marcou reunião. Como montar o seu Jarvis sem programar.
+`O Jarvis do Homem de Ferro com Claude: 4 níveis (enxergar, preparar, agir e antecipar), o que as pesquisas mostram sobre a velocidade dos agentes de IA e para onde isso vai.
 
 🚀 Demanda Start: https://demandainfinita.com/start
+
+FONTES
+• METR, Time Horizon 1.1: https://metr.org/blog/2026-01-29-time-horizon-1-1/
+• Stanford AI Index 2025: https://hai.stanford.edu/ai-index/2025-ai-index-report
+• Anthropic Economic Index, jan/2026: https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
+• Sequoia, Services: The New Software: https://www.sequoiacap.com/article/services-the-new-software/
+• Claude no Chrome: https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome
+• Tarefas agendadas: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
 
 CAPÍTULOS
 ${chapters}`;
