@@ -248,13 +248,17 @@ const R = [
   ]
  },
  {
-  "cap": "Nível 1: ele lê sua vida",
-  "goal": "Conectores + pergunta que cruza fontes.",
+  "cap": "Nível 1: enxergar",
+  "goal": "Conectores + 3 perguntas que cruzam fontes. Fechar com o critério pra subir de nível.",
   "it": [
    [
     "c",
     "lt",
     "NÍVEL 1 · ENXERGAR"
+   ],
+   [
+    "s",
+    "Nível um é <em>enxergar</em>. Pensa num assistente no primeiro dia: antes de fazer qualquer coisa, ele precisa saber o que está acontecendo. E a sua vida de trabalho está espalhada: um pedaço no e-mail, um na agenda, outro num documento que você nem lembra."
    ],
    [
     "c",
@@ -263,26 +267,47 @@ const R = [
    ],
    [
     "s",
-    "Nível um. Você conecta o e-mail e a agenda. E aqui está o erro de quase todo mundo: perguntar coisa que o aplicativo já responde, tipo “qual minha próxima reunião”."
+    "Você conecta o e-mail e a agenda. E aqui está o erro de quase todo mundo: perguntar o que o aplicativo já responde, tipo “qual a minha próxima reunião”. Isso é usar um assistente como despertador."
    ],
    [
     "s",
-    "Faz pergunta que <em>cruza informação</em>. “Quem está esperando resposta minha há mais de três dias?” “Qual reunião dessa semana não precisava existir?”"
+    "Faz pergunta que <em>cruza informação</em>. Primeira: “quem está esperando resposta minha há mais de três dias, e qual dessas demoras pode me custar dinheiro?”"
    ],
    [
     "c",
     "tela",
-    "GRAVAÇÃO REAL das duas perguntas"
+    "GRAVAÇÃO REAL · deixar a resposta aparecer"
    ],
    [
     "s",
-    "[COMENTE O QUE TE SURPREENDEU NA RESPOSTA]"
+    "Segunda: “olhando a minha agenda da semana, quais reuniões poderiam ter sido uma mensagem?”"
+   ],
+   [
+    "s",
+    "Terceira, a minha preferida: “com base nas duas últimas semanas, o que eu digo que é prioridade e não está recebendo o meu tempo?”"
+   ],
+   [
+    "c",
+    "tela",
+    "GRAVAÇÃO REAL · pausar na resposta e reagir"
+   ],
+   [
+    "s",
+    "Essa dói. Porque agora ele não está só buscando: está te mostrando um <em>padrão</em> que você não vê, porque você está dentro dele."
+   ],
+   [
+    "s",
+    "[CONTE O QUE TE SURPREENDEU]"
+   ],
+   [
+    "s",
+    "Quando eu confio no que ele <em>lê</em>, eu subo de nível. Se ele errou nome ou data aqui, não adianta mandar ele agir."
    ]
   ]
  },
  {
-  "cap": "Nível 2: ele prepara",
-  "goal": "Demo do dossiê: várias etapas num pedido só.",
+  "cap": "Nível 2: preparar",
+  "goal": "Um pedido, várias etapas, depois uma segunda rodada em que ele discorda de você.",
   "it": [
    [
     "c",
@@ -291,12 +316,12 @@ const R = [
    ],
    [
     "s",
-    "Nível dois é onde começa a parecer filme. Um pedido só, com várias etapas:"
+    "Nível dois é <em>preparar</em>. Aqui ele deixa de responder pergunta e passa a te entregar um trabalho pronto. É a diferença entre o estagiário que acha o arquivo e o que já chega com a pasta montada."
    ],
    [
     "c",
     "tela",
-    "PEDIDO NA TELA · “Tenho reunião às 15h. Leia o histórico de e-mails com essa pessoa, pesquise a empresa, e me entregue uma página: o que ela quer, o que eu prometi, três perguntas e o que pode fazer essa conversa dar errado.”"
+    "PEDIDO NA TELA · “Tenho reunião às 15h. Leia o histórico de e-mails com essa pessoa, pesquise a empresa e me entregue uma página: o que ela quer, o que eu prometi, três perguntas e o que pode fazer essa conversa dar errado. Separe o que é fato do que é suposição sua.”"
    ],
    [
     "c",
@@ -305,17 +330,30 @@ const R = [
    ],
    [
     "s",
-    "Repara no último item: <em>o que pode dar errado</em>. Eu não quero um puxa-saco. Quero um conselheiro."
+    "Num pedido só: ele leu, pesquisou, organizou e escreveu. Feito na mão, isso é meia manhã que quase ninguém tira, e por isso a gente entra em reunião no improviso."
    ],
    [
     "s",
-    "Um assistente bom te entrega a informação. Um ótimo te avisa da armadilha."
+    "Olha a última frase do pedido: <em>separe o que é fato do que é suposição</em>. Sem isso, ele pode te entregar um chute com cara de certeza."
+   ],
+   [
+    "c",
+    "tela",
+    "PEDIDO 2 · “Agora faça o papel do cliente e levante as três objeções mais difíceis. Responda mal de propósito se a minha resposta for fraca.”"
+   ],
+   [
+    "s",
+    "E aqui é onde quase ninguém vai: você <em>treina</em> com ele antes da reunião. Ele vira o cliente desconfiado, e você erra de graça."
+   ],
+   [
+    "s",
+    "Um assistente bom entrega a informação. Um ótimo te avisa da armadilha."
    ]
   ]
  },
  {
-  "cap": "Nível 3: ele age",
-  "goal": "Claude no Chrome: clica e preenche. Plano pago, com aprovação.",
+  "cap": "Nível 3: agir",
+  "goal": "Claude no Chrome: clica e preenche. Plano pago, aprovação manual ligada.",
   "it": [
    [
     "c",
@@ -324,30 +362,43 @@ const R = [
    ],
    [
     "s",
-    "Nível três: ele coloca a mão. Com a extensão do Claude no Chrome, que é dos planos pagos, ele <em>abre site, clica e preenche</em> formulário."
+    "Nível três é <em>agir</em>. Até aqui ele lia e escrevia. Agora, com a extensão do Claude no Chrome, nos planos pagos, ele <em>abre site, clica e preenche formulário</em> como você faria."
    ],
    [
     "c",
     "tela",
-    "GRAVAÇÃO REAL · Claude no Chrome: “Visite o site de 3 concorrentes, veja o que cada um oferece e por quanto, e monte uma tabela. Onde não houver preço, escreva que não informa.”"
+    "GRAVAÇÃO REAL · “Visite o site de 3 concorrentes. Monte uma tabela com oferta, preço, promessa principal e como pedem contato. Onde não houver informação, escreva que não informa. Depois me diga o que nenhum deles oferece.”"
    ],
    [
     "s",
-    "Olha o cursor andando sozinho. Isso um estagiário levaria uma tarde."
+    "Olha o cursor andando sozinho."
    ],
    [
     "c",
     "tela",
-    "acelere a gravação e mostre o tempo real no canto"
+    "acelerar a gravação e mostrar o tempo real no canto"
    ],
    [
     "s",
-    "E repara que ele <em>para e pede licença</em>. Comprar e criar conta, por exemplo, ele não faz. E eu deixo a aprovação manual ligada."
+    "A tabela é útil. Mas o ouro está na última linha: <em>o que nenhum deles oferece</em>. Isso deixa de ser pesquisa e vira estratégia."
+   ],
+   [
+    "s",
+    "Outro que vale muito: abrir um cadastro chato, daqueles com vinte campos, e mandar preencher com os dados de um documento seu, <em>sem enviar</em>. Você confere e aperta o botão."
    ],
    [
     "c",
     "tela",
-    "CARD · Claude no Chrome: planos pagos; compras e criação de contas são bloqueadas · Claude Help Center"
+    "GRAVAÇÃO · formulário de EXEMPLO sendo preenchido, parando antes de enviar"
+   ],
+   [
+    "s",
+    "E atenção: aqui o erro custa mais caro, porque ele mexe no mundo de verdade. Página da internet pode ter instrução escondida tentando enganar a IA. Por isso eu deixo a <em>aprovação manual</em> ligada e não solto ele em banco nem em sistema sensível."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · Claude no Chrome: planos pagos · compras e criação de contas bloqueadas · Claude Help Center"
    ],
    [
     "s",
@@ -356,8 +407,8 @@ const R = [
   ]
  },
  {
-  "cap": "Nível 4: ele chega trabalhando",
-  "goal": "Tarefa agendada: o chefe de gabinete.",
+  "cap": "Nível 4: antecipar",
+  "goal": "Tarefa agendada: o chefe de gabinete. É o clímax.",
   "it": [
    [
     "c",
@@ -366,25 +417,42 @@ const R = [
    ],
    [
     "s",
-    "Nível quatro é quando você <em>para de chamar</em>. Você escreve o pedido uma vez e agenda."
+    "Nível quatro é <em>antecipar</em>, e é onde vira filme. Nos três primeiros, nada acontece se você não lembrar de pedir. Aqui, ele <em>chega trabalhando</em>."
+   ],
+   [
+    "s",
+    "Sabe o que um presidente de empresa tem e a gente não? Um chefe de gabinete: alguém que chega antes, lê tudo e diz “hoje o que importa é isso”."
    ],
    [
     "c",
     "tela",
-    "PEDIDO NA TELA · “Todo dia às 7h: minhas reuniões, quem espera resposta, o que vence hoje, e a UMA coisa que eu não posso deixar passar.”"
-   ],
-   [
-    "s",
-    "Todo dia às sete, está pronto. Roda na nuvem, mesmo com o computador desligado, nos planos pagos."
+    "PEDIDO NA TELA · “Todo dia útil às 7h: minhas reuniões com o que preciso saber de cada uma, quem espera resposta com rascunho pronto, o que vence hoje e a UMA coisa que não posso deixar passar. Se nada for urgente, diga que não há nada. Não envie nada.”"
    ],
    [
     "c",
     "tela",
-    "CARD · tarefas agendadas rodam remotamente · as que usam arquivos locais ou o Chrome precisam do computador ligado · Claude Help Center"
+    "GRAVAÇÃO · criando a tarefa agendada e rodando uma vez"
    ],
    [
     "s",
-    "Só não confunde: o que usa o Chrome ou um arquivo do seu computador precisa dele ligado."
+    "Repara em <em>“se nada for urgente, diga que não há nada”</em>. Sem isso, ele inventa urgência, você para de ler em uma semana e o Jarvis morre."
+   ],
+   [
+    "s",
+    "Na sexta tem a segunda tarefa: “o que eu prometi esta semana e não cumpri, e o que você sugere parar de fazer?”"
+   ],
+   [
+    "s",
+    "Roda na nuvem, mesmo com o computador desligado, nos planos pagos. O que usa o Chrome ou arquivo do seu computador precisa dele ligado. E se um aplicativo exigir aprovação, a tarefa pode ficar esperando você."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · tarefas agendadas rodam remotamente · planos pagos · Claude Help Center"
+   ],
+   [
+    "s",
+    "Os quatro níveis em uma frase: ele <em>vê</em>, <em>prepara</em>, <em>faz</em> e <em>chega antes</em>. E não pule degrau: cada um só funciona se você confiou no anterior."
    ]
   ]
  },
@@ -465,13 +533,57 @@ const R = [
     "Três perguntas. A empresa já paga alguém pra isso? Se repete toda semana? E dá pra conferir se ficou certo? Três sins, você tem um serviço."
    ],
    [
+    "c",
+    "lt",
+    "DEMANDA START · criar e vender"
+   ],
+   [
     "s",
-    "Pra não fazer isso sozinho, eu criei a <em>Demanda Start</em>: aulas, comunidade e materiais pra criar, vender e entregar agentes de IA. Um ano de acesso, em até doze vezes de <em>noventa e nove e cinquenta e oito</em>."
+    "Agora deixa eu ser direto com você. Ver o agente funcionando é a parte fácil. A parte que trava é outra: <em>pra quem vender, quanto cobrar e o que falar na reunião</em>."
+   ],
+   [
+    "s",
+    "Agente pronto sem cliente não paga conta. Foi por isso que eu criei a <em>Demanda Start</em>: pra ensinar as duas metades, criar e vender."
    ],
    [
     "c",
     "tela",
-    "demandainfinita.com/start · 12x R$ 99,58"
+    "TELA · as 3 etapas: CRIAR · ATRAIR · VENDER"
+   ],
+   [
+    "s",
+    "São <em>vinte e uma aulas</em>, da instalação até o contrato. Dez pra criar e onze pra vender: oferta, preço, LinkedIn, reunião e objeções."
+   ],
+   [
+    "c",
+    "tela",
+    "TELA · os 5 agentes: ATENDIMENTO · FOLLOW-UP · CRM · COBRANÇA · CAIXA RÁPIDO"
+   ],
+   [
+    "s",
+    "Junto vão <em>cinco agentes prontos</em> pra replicar, com guia, prompt e skill. E o CRM com painel já na plataforma, pra você não perder nenhum interessado."
+   ],
+   [
+    "c",
+    "tela",
+    "TELA · plataforma rodando (dados fictícios) + comunidade"
+   ],
+   [
+    "s",
+    "Tem suporte, comunidade e um bônus que eu faço questão: <em>dois encontros individuais comigo</em>. Um pra olhar o seu caso e a sua oferta, outro pro caminho até o primeiro cliente."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · 12x R$ 99,58 ou R$ 980 à vista · 1 ano de acesso · 7 dias de garantia"
+   ],
+   [
+    "s",
+    "São doze vezes de <em>noventa e nove e cinquenta e oito</em>, com um ano de acesso. Entrou e não fez sentido? Em até sete dias o dinheiro volta."
+   ],
+   [
+    "s",
+    "Eu não prometo faturamento, porque isso depende de você executar. O que eu entrego é o caminho pronto. Link aqui embaixo: <em>demandainfinita.com/start</em>."
    ],
    [
     "c",
