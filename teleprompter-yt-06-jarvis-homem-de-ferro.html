@@ -135,29 +135,29 @@ const D = {};
 
 const R = [
  {
-  "cap": "A pergunta",
+  "cap": "Abertura",
   "goal": "",
   "it": [
    [
     "c",
     "corte",
-    "INSERIR · trecho curto (5 a 8 s) do Tony Stark conversando com o Jarvis"
+    "INSERIR · trecho curto do Tony Stark conversando com o Jarvis"
    ],
    [
     "s",
-    "Quando a gente viu isso no cinema, pensou: um dia, talvez, daqui a algumas décadas."
+    "Quando a gente viu essa cena no cinema,<br> pensou: talvez um dia a gente tenha o nosso próprio Jarvis.<br> É sensacional ver o Homem de Ferro conversando com ele,<br> pedindo as coisas e ele fazendo."
    ],
    [
     "s",
-    "Só que chegou muito mais rápido do que a gente imaginava. Já dá pra ter o seu."
+    "Só que, sendo bem sincero,<br> chegou muito mais rápido do que a gente imaginava.<br> Hoje já dá pra ter o seu."
    ],
    [
     "s",
-    "E aí vem a pergunta: se isso já existe, e você continua fazendo tudo na mão, quanto tempo vai perder enquanto outra pessoa já tem um assistente trabalhando pra ela?"
+    "Agora imagina você competindo com uma pessoa<br> que já tem uma inteligência artificial trabalhando pra ela desse jeito.<br> Com certeza você vai perder espaço no mercado."
    ],
    [
     "s",
-    "Neste vídeo eu vou te mostrar como configurar o seu, sem saber programar. Primeiro, por que isso ficou possível justo agora. Depois, os quatro níveis para montar. E no final, o que isso muda no nosso trabalho."
+    "Então nesse vídeo eu vou te mostrar como configurar o seu Jarvis,<br> sem precisar saber programar.<br> Primeiro, por que isso ficou possível agora.<br> Depois, os quatro níveis que você precisa entender pra montar o seu.<br> Então vamos lá."
    ]
   ]
  },
@@ -167,38 +167,34 @@ const R = [
   "it": [
    [
     "s",
-    "Vamos começar pelo motivo. Até pouco tempo, a inteligência artificial só respondia. Você perguntava, ela escrevia, e o trabalho continuava sendo seu."
-   ],
-   [
-    "s",
-    "O que está mudando é que ela começou a fazer. E duas coisas explicam essa mudança."
+    "Bom, e por que só agora?<br> Porque até pouco tempo a inteligência artificial só respondia, né?<br> Você perguntava, ela escrevia,<br> e o trabalho continuava sendo seu.<br> Agora ela começou a fazer."
    ],
    [
     "c",
     "tela",
-    "CARD · METR: o tamanho da tarefa dobra a cada ~4 meses desde 2023 (principalmente programação, 50% de acerto)"
+    "CARD · METR: o tamanho da tarefa dobra a cada ~4 meses desde 2023 (principalmente programação)"
    ],
    [
     "s",
-    "A primeira é o tamanho da tarefa. Um laboratório chamado METR mede até onde uma IA consegue ir sozinha. Desde 2023, o tamanho da tarefa que ela termina vem dobrando mais ou menos a cada quatro meses. Esse teste olha principalmente para programação, e conta como sucesso acertar metade das vezes, mas a direção é muito clara."
+    "E olha que interessante.<br> Tem um laboratório chamado METR que mede o tamanho da tarefa<br> que uma IA consegue fazer sozinha.<br> Desde 2023, isso vem dobrando mais ou menos a cada quatro meses.<br> É mais em programação, tá? E ela ainda erra.<br> Mas olha a velocidade."
    ],
    [
     "c",
     "tela",
-    "CARD · Stanford AI Index 2025: custo no nível GPT-3.5 caiu mais de 280× entre nov/2022 e out/2024"
+    "CARD · Stanford AI Index 2025: custo no nível GPT-3.5 caiu mais de 280× em menos de 2 anos"
    ],
    [
     "s",
-    "A segunda é o preço. A universidade de Stanford mostrou que usar uma IA do nível do primeiro ChatGPT ficou mais de duzentas e oitenta vezes mais barato em menos de dois anos."
+    "E o preço?<br> A universidade de Stanford mostrou que usar uma IA do nível do primeiro ChatGPT<br> ficou mais de 280 vezes mais barato em menos de dois anos."
    ],
    [
     "s",
-    "Ou seja, ela consegue fazer mais, e custa menos. Por isso o Jarvis saiu do filme. Só que ele não nasce pronto. Você constrói como quem treina um assistente novo, um nível de cada vez."
+    "Ou seja, ela faz mais coisa e custa menos.<br> Por isso que o Jarvis saiu do filme.<br> Só que ele não vem pronto, tá?<br> Você vai montando, igual quando entra alguém novo no time."
    ]
   ]
  },
  {
-  "cap": "Nível 1: enxergar",
+  "cap": "Nível 1: ele enxerga",
   "goal": "",
   "it": [
    [
@@ -208,24 +204,24 @@ const R = [
    ],
    [
     "s",
-    "No primeiro dia, um assistente não faz nada antes de entender a sua rotina. Então o primeiro nível é deixar o Claude enxergar."
+    "Então vamos pro primeiro nível, que é fazer ele enxergar.<br> Porque pensa comigo:<br> alguém que acabou de entrar na empresa não faz nada<br> sem antes entender a rotina, né?"
    ],
    [
     "s",
-    "Você faz isso ligando os chamados conectores, que dão acesso ao seu e-mail e à sua agenda. No plano grátis dá pra ligar um, e nos planos pagos dá pra ligar os dois."
+    "Aqui você vai nos conectores e liga o seu e-mail e a sua agenda.<br> No plano grátis dá pra ligar um.<br> Pra ligar os dois, precisa do plano pago."
    ],
    [
     "s",
-    "Depois disso, vem o segredo desse nível: não pergunte o que o aplicativo já te mostra. Pergunte o que exige juntar informação."
+    "E aqui está o pulo do gato.<br> Não fica perguntando coisa que o aplicativo já te mostra.<br> Pergunta assim:<br> “o que eu falo que é prioridade e não está recebendo o meu tempo?”"
    ],
    [
     "s",
-    "Por exemplo: “o que eu digo que é prioridade e não está recebendo o meu tempo?”. Para responder, ele precisa cruzar o que você escreve com o que está na sua agenda. E é aí que aparece um padrão que você, de dentro da rotina, não consegue ver."
+    "Aí ele precisa cruzar o que você escreve com o que está na sua agenda.<br> E te mostra uma coisa que você, no meio da correria, não enxerga."
    ]
   ]
  },
  {
-  "cap": "Nível 2: preparar",
+  "cap": "Nível 2: ele prepara",
   "goal": "",
   "it": [
    [
@@ -235,24 +231,24 @@ const R = [
    ],
    [
     "s",
-    "Quando você confia no que ele lê, dá pra pedir o próximo passo: que ele prepare as coisas pra você."
+    "Beleza, ele já enxerga.<br> Agora ele pode preparar as coisas pra você."
    ],
    [
     "s",
-    "Pensa numa reunião marcada para as três da tarde. Você pede assim: “leia o que já conversamos com essa pessoa, pesquise a empresa dela e me entregue uma página com o que ela quer, o que eu prometi e três perguntas para fazer. Separe o que é fato do que é suposição sua.”"
+    "Vamos supor que você tem uma reunião às três da tarde.<br> Você pede assim:<br> “lê o que eu já conversei com essa pessoa, pesquisa a empresa dela<br> e me entrega uma página com o que ela quer, o que eu prometi<br> e três perguntas pra eu fazer.”"
    ],
    [
     "s",
-    "Em um único pedido, ele lê, pesquisa e organiza. E aquela última frase é importante, porque impede que um palpite chegue pra você com cara de certeza."
+    "E coloca no final:<br> “separa o que é fato do que é suposição sua.”<br> Isso é muito importante,<br> senão ele te entrega um chute com cara de certeza."
    ],
    [
     "s",
-    "Com a página pronta, você ainda pode pedir que ele faça o papel do cliente e levante as objeções mais difíceis. Assim você treina antes, e chega na reunião sabendo o que responder."
+    "E dá pra ir além.<br> Pede pra ele fazer o papel do cliente<br> e jogar as objeções mais difíceis em cima de você.<br> Aí você já chega na reunião treinado."
    ]
   ]
  },
  {
-  "cap": "Nível 3: agir",
+  "cap": "Nível 3: ele faz",
   "goal": "",
   "it": [
    [
@@ -262,24 +258,28 @@ const R = [
    ],
    [
     "s",
-    "Até aqui ele leu e escreveu. No terceiro nível, ele passa a mexer nas coisas."
+    "Até aqui ele leu e escreveu.<br> No nível três, ele coloca a mão na massa."
    ],
    [
     "s",
-    "Isso é feito com o Claude no Chrome, que é dos planos pagos. Ele abre sites, clica e preenche formulários no seu navegador."
+    "Com o Claude no Chrome, que é dos planos pagos,<br> ele abre site, clica e preenche formulário no seu navegador."
    ],
    [
     "s",
-    "Um bom primeiro pedido é: “visite o site de três concorrentes, monte uma tabela com o que cada um oferece e me diga o que nenhum deles está oferecendo”. A tabela economiza a sua tarde, e a última pergunta já vira ideia de negócio."
+    "Um pedido bem simples pra começar:<br> “entra no site de três concorrentes meus, monta uma tabela<br> com o que cada um oferece e me fala o que nenhum deles está oferecendo.”"
    ],
    [
     "s",
-    "Só que, quando ele age, o erro custa mais caro. Por isso, deixe ligada a opção de aprovar cada ação, e não entregue pra ele o que é sensível, como o banco. A lógica é a mesma de um funcionário novo: a confiança aumenta aos poucos."
+    "A tabela já te economiza uma tarde.<br> Mas essa última pergunta, essa vale dinheiro."
+   ],
+   [
+    "s",
+    "Só um detalhe: deixa ligada a opção de aprovar cada ação.<br> E não entrega pra ele coisa sensível, tipo banco.<br> Confiança a gente vai dando aos poucos, né?"
    ]
   ]
  },
  {
-  "cap": "Nível 4: antecipar",
+  "cap": "Nível 4: ele chega antes",
   "goal": "",
   "it": [
    [
@@ -289,24 +289,24 @@ const R = [
    ],
    [
     "s",
-    "Nos três primeiros níveis, nada acontece se você não pedir. No quarto, ele começa antes de você."
+    "E o nível quatro, pra mim, é onde vira o Jarvis de verdade.<br> Porque até agora, se você não pedir, nada acontece.<br> Aqui não. Ele começa antes de você."
    ],
    [
     "s",
-    "Você escreve o pedido uma vez e agenda: “todo dia útil às sete, me mostre as reuniões, quem espera uma resposta minha e a única coisa que eu não posso deixar passar. Se não houver nada urgente, diga que não há nada.”"
+    "Você escreve uma vez só:<br> “todo dia útil, sete da manhã, me mostra as reuniões,<br> quem está esperando resposta minha<br> e a única coisa que eu não posso deixar passar.<br> Se não tiver nada urgente, me fala que não tem.”"
    ],
    [
     "s",
-    "A partir daí, o resumo chega sozinho, mesmo com o computador desligado, nos planos pagos. É como ter um chefe de gabinete que chega antes de você e separa o que importa."
+    "E pronto. Todo dia chega pra você,<br> mesmo com o computador desligado, nos planos pagos."
    ],
    [
     "s",
-    "Repara na ordem: primeiro ele enxerga, depois prepara, depois age, e só então se antecipa. Cada nível se apoia no anterior. Se você pular direto para o último, vai automatizar uma coisa em que ainda não confia."
+    "Então ficou assim:<br> ele enxerga, prepara, faz e chega antes.<br> E não pula etapa, tá?<br> Senão você automatiza uma coisa que ainda nem confia."
    ]
   ]
  },
  {
-  "cap": "O que muda no nosso trabalho",
+  "cap": "O que muda pra gente",
   "goal": "",
   "it": [
    [
@@ -316,29 +316,20 @@ const R = [
    ],
    [
     "s",
-    "E quando tudo isso está funcionando, aparece uma pergunta. Se ele lê, prepara, age e avisa, o que sobra pra mim?"
-   ],
-   [
-    "c",
-    "tela",
-    "CARD · Anthropic Economic Index, jan/2026: Claude.ai, 52% colaboração × 45% automação (nov/2025)"
+    "Agora, deixa eu te falar o que eu penso disso tudo.<br> Se ele lê, prepara, faz e ainda me avisa,<br> o que sobra pra mim?"
    ],
    [
     "s",
-    "Por enquanto, a maioria das pessoas ainda trabalha junto com a IA. Um estudo da própria Anthropic mostrou que, nas conversas do Claude, um pouco mais da metade era de colaboração, e quarenta e cinco por cento era a pessoa mandando fazer."
+    "Na minha visão, executar vai ficar barato.<br> O que vai valer é decidir o que fazer,<br> assumir a responsabilidade e cuidar das pessoas."
    ],
    [
     "s",
-    "A minha opinião é que essa balança vai se mover. E quando executar ficar barato, o que ganha valor é decidir o que vale a pena fazer, assumir a responsabilidade e cuidar das pessoas."
-   ],
-   [
-    "s",
-    "Então o Jarvis não serve pra você pensar menos. Serve pra você parar de gastar a cabeça lembrando do que prometeu, e usar ela no que só você resolve."
+    "Então o Jarvis não é pra você pensar menos.<br> É pra você parar de gastar a cabeça com o que é repetitivo<br> e usar ela no que só você resolve."
    ]
   ]
  },
  {
-  "cap": "O próximo passo pra você",
+  "cap": "Demanda Start",
   "goal": "",
   "it": [
    [
@@ -348,23 +339,19 @@ const R = [
    ],
    [
     "s",
-    "Agora, talvez você tenha pensado: “muita empresa pagaria por isso”. Pagaria mesmo. Mas montar é só uma parte. A que costuma travar é saber para quem oferecer, quanto cobrar e o que falar na reunião."
+    "E talvez você esteja pensando:<br> “Igor, muita empresa pagaria por isso.”<br> Pagaria mesmo.<br> Só que montar é uma parte.<br> Eu vejo muita gente que trava na hora de vender:<br> não sabe chegar no empresário, não sabe quanto cobrar."
    ],
    [
     "s",
-    "Foi por isso que eu criei a <em>Demanda Start</em>. Ela ensina as duas metades do caminho: como criar o agente e como vender esse agente para uma empresa."
+    "Por isso eu criei a Demanda Start,<br> que é justamente o meu programa onde eu ensino você a montar as soluções<br> e também a vender."
    ],
    [
     "s",
-    "São vinte e uma aulas, que começam na instalação e vão até o contrato. Junto, você recebe cinco agentes prontos para adaptar e um CRM na própria plataforma, para acompanhar cada interessado."
+    "São 21 aulas, do zero até o contrato.<br> Você leva cinco agentes prontos pra adaptar e o CRM na plataforma.<br> Tem comunidade, suporte<br> e dois encontros individuais comigo."
    ],
    [
     "s",
-    "E você não faz isso sozinho. Tem comunidade, tem suporte e tem dois encontros individuais comigo: um para olhar a sua oferta, e outro para planejar o seu primeiro cliente."
-   ],
-   [
-    "s",
-    "O acesso vale por um ano e sai em doze vezes de noventa e nove e cinquenta e oito. Se você entrar e sentir que não é pra você, tem sete dias para pedir o dinheiro de volta. O link está aqui embaixo."
+    "É um ano de acesso, em doze vezes de 99,58.<br> Entrou e não curtiu? Em sete dias você pede o dinheiro de volta.<br> Se você está com essa dor, clica no link aqui embaixo,<br> vai ser uma honra ter você lá."
    ]
   ]
  },
@@ -374,7 +361,7 @@ const R = [
   "it": [
    [
     "s",
-    "Se for começar por um serviço, comece por um que mostre resultado rápido em dinheiro, como a cobrança. No próximo vídeo eu te explico como esse agente funciona. É só clicar aqui."
+    "E se for pra começar vendendo um serviço,<br> eu começaria por um que mostra dinheiro rápido: cobrança.<br> Eu te explico nesse vídeo aqui, ó.<br> Espero que você tenha gostado.<br> Deus abençoe a sua vida e os seus negócios."
    ],
    [
     "c",
