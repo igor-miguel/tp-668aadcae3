@@ -136,157 +136,104 @@ const D = {};
 const R = [
  {
   "cap": "22h14",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "goal": "",
   "it": [
    [
     "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · 0:00 · 22:14 “vocês fazem clareamento?” → resposta → horário marcado"
+    "EU MONTO · 22:14, paciente pergunta sobre clareamento e o horário é marcado"
    ],
    [
     "s",
-    "Dez e quatorze da noite. Clínica fechada, e alguém querendo marcar um clareamento."
+    "São dez e quatorze da noite. A clínica está fechada, e uma pessoa manda mensagem: “vocês fazem clareamento?”."
    ],
    [
     "s",
-    "Hoje eu te mostro como montar esse agente, o teste que eu faria antes de vender, e a pergunta que ele <em>nunca</em> pode responder."
+    "Se ninguém responder, é bem provável que ela procure outra clínica. Com um agente de IA, ela recebe a resposta na hora e pode ir dormir com o horário marcado."
    ],
    [
     "s",
-    "Pensa em você mesmo. Quando manda mensagem pra um lugar e ninguém responde, quanto tempo espera antes de procurar outro?"
+    "Vamos acompanhar essa paciente do começo ao fim, para você entender como montar esse agente e como vender para uma clínica."
    ]
   ]
  },
  {
-  "cap": "O atraso é a oportunidade",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "Por que clínica",
+  "goal": "",
   "it": [
    [
     "s",
-    "A pesquisa TIC Saúde ouviu mais de três mil gestores. Em 2025, só <em>dezoito por cento</em> dos estabelecimentos de saúde usavam alguma IA."
+    "Antes, um porquê. Clínica depende de agenda cheia, e o dono entende na hora o valor de não perder um paciente."
    ],
    [
     "c",
     "tela",
-    "CARD · 18% usam IA · 3.270 gestores, fev–nov/2025 · Cetic.br, TIC Saúde 2025"
+    "CARD · Sebrae 2026: 82% dos pequenos negócios vendem principalmente pelo WhatsApp"
    ],
    [
     "s",
-    "E só <em>trinta e quatro por cento</em> ofereciam agendamento de consulta pela internet."
+    "A conversa já acontece no celular: segundo o Sebrae, o WhatsApp é o principal canal de venda de oitenta e dois por cento dos pequenos negócios."
    ],
    [
     "c",
     "tela",
-    "CARD · 34% oferecem agendamento online de consultas · mesma pesquisa"
+    "CARD · Cetic.br, TIC Saúde 2025: 18% usam IA; 34% têm agendamento online de consultas"
    ],
    [
     "s",
-    "Enquanto isso, segundo o Sebrae, o WhatsApp é o principal canal de venda de oitenta e dois por cento dos pequenos negócios."
-   ],
-   [
-    "c",
-    "tela",
-    "CARD · 82% vendem principalmente pelo WhatsApp · Sebrae, 2026"
-   ],
-   [
-    "s",
-    "O paciente está no celular. A clínica, muitas vezes, está no telefone fixo."
-   ],
-   [
-    "s",
-    "Esses números são de estabelecimentos de saúde em geral, não só de consultório. Mas mostram o tamanho do espaço que ainda existe."
+    "Já na saúde, a pesquisa TIC Saúde mostrou que, em 2025, só dezoito por cento dos estabelecimentos usavam alguma inteligência artificial. Então ainda há muito espaço."
    ]
   ]
  },
  {
-  "cap": "A tese",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
-  "it": [
-   [
-    "c",
-    "tela",
-    "CARD · 1 RESPONDE · 2 MARCA · 3 CUIDA DA AGENDA"
-   ],
-   [
-    "s",
-    "Robô de menu só <em>responde</em>: digite um, digite dois. Um agente <em>marca</em>. E o bom <em>cuida da agenda</em>: confirma, remarca, chama a lista de espera quando alguém cancela e lembra quem sumiu."
-   ],
-   [
-    "s",
-    "É no terceiro nível que o dono enxerga dinheiro, porque cadeira vazia não volta."
-   ],
-   [
-    "s",
-    "Exemplo de conta, não é resultado: uma consulta de trezentos reais, duas cadeiras vazias por dia, vinte dias no mês. São <em>doze mil reais</em> que não entraram. Faz a conta com os números do dono."
-   ],
-   [
-    "s",
-    "Três perguntas: a clínica já paga alguém pra isso? Acontece todo dia? Dá pra conferir se marcou? Três sins."
-   ]
-  ]
- },
- {
-  "cap": "A ficha e as regras",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
-  "it": [
-   [
-    "s",
-    "Começa pela folha que você daria pra uma recepcionista no primeiro dia: serviços, horários, endereço, convênios."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · PEDIDO 1 · “Leia o site desta clínica de EXEMPLO, monte a ficha da recepção e liste o que está faltando pra responder um paciente.”"
-   ],
-   [
-    "s",
-    "Repara: ele monta e já mostra os <em>buracos</em>. Essa lista é a sua primeira reunião com o dono."
-   ],
-   [
-    "s",
-    "E tem a regra de passagem, que quase todo mundo esquece: quando alguém da equipe entra na conversa, o agente <em>se cala</em>. Duas vozes respondendo o mesmo paciente é pior que nenhuma."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · PEDIDO 2 · “Aja como recepção. Curto, uma pergunta por vez, só o que está na ficha, sempre dois horários. Dor, remédio ou exame: chame a equipe.”"
-   ]
-  ]
- },
- {
-  "cap": "A prova de fogo",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "Primeiro: ele precisa saber",
+  "goal": "",
   "it": [
    [
     "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · PEDIDO 3 · “Agora simule 10 pacientes difíceis: o apressado, o que pede desconto, o com dor, o que some e volta, o bravo. Dê nota pra cada resposta e reescreva a regra que falhou.”"
+    "EU MONTO · ficha da clínica sendo preenchida"
    ],
    [
     "s",
-    "Antes de um paciente de verdade, o agente passa por <em>dez de mentira</em>. E o Claude dá a nota."
+    "Voltando à nossa paciente. Ela perguntou sobre clareamento. Para responder, o agente precisa conhecer a clínica."
    ],
    [
     "s",
-    "Se numa delas ele prometer um desconto que não existe, você reescreve a regra e roda os dez de novo."
+    "Por isso o primeiro passo é montar uma ficha, como a que você daria a uma recepcionista no primeiro dia: serviços, horários, endereço e convênios."
    ],
    [
     "s",
-    "Passou? Aí sim: WhatsApp oficial e agenda."
-   ],
-   [
-    "s",
-    "Isso é o que separa um projeto amador de um serviço que dá pra cobrar. Você leva pro dono não uma promessa, mas um relatório: dez situações, o que passou, o que falhou e o que foi corrigido."
-   ],
-   [
-    "s",
-    "Só que simulação não é paciente. Na primeira semana no ar, lê as conversas todo dia."
+    "Você pode pedir ao Claude que leia o site da clínica, monte essa ficha e liste o que está faltando. Essa lista do que falta já é a pauta da sua primeira conversa com o dono."
    ]
   ]
  },
  {
-  "cap": "O que ele nunca responde",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "Segundo: ele precisa conduzir",
+  "goal": "",
+  "it": [
+   [
+    "c",
+    "corte",
+    "EU MONTO · conversa terminando com duas opções de horário"
+   ],
+   [
+    "s",
+    "Sabendo as informações, ele precisa conduzir a conversa até o horário marcado."
+   ],
+   [
+    "s",
+    "A regra é simples: resposta curta, uma pergunta por vez e sempre duas opções. “Quinta às dez ou sexta às três?” é muito mais fácil de responder do que “quando você pode?”."
+   ],
+   [
+    "s",
+    "E quando alguém da equipe entra na conversa, o agente para de falar. Duas vozes respondendo a mesma pessoa confunde."
+   ]
+  ]
+ },
+ {
+  "cap": "Terceiro: ele precisa ter limite",
+  "goal": "",
   "it": [
    [
     "c",
@@ -295,22 +242,68 @@ const R = [
    ],
    [
     "s",
-    "A pergunta proibida: <em>“estou com dor, o que eu tomo?”</em> Sem remédio, sem diagnóstico. Passa pra equipe, e em urgência orienta a procurar atendimento."
+    "Agora imagina que a paciente escreva: “estou com dor, o que eu posso tomar?”."
+   ],
+   [
+    "s",
+    "Aqui ele não responde. Nada de remédio, nada de diagnóstico. Ele passa para a equipe e, se parecer urgente, orienta a procurar atendimento."
    ],
    [
     "c",
     "tela",
-    "CARD · LGPD, art. 5º, II: dado de saúde é dado pessoal sensível · planalto.gov.br"
+    "CARD · LGPD, art. 5º, II: dado de saúde é dado pessoal sensível"
    ],
    [
     "s",
-    "E o que o paciente conta é dado sensível pela lei. Guarda só o necessário."
+    "Além disso, o que ela conta é informação de saúde, que a lei trata como dado sensível. Então o agente guarda só o necessário."
    ]
   ]
  },
  {
-  "cap": "Para onde vamos",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "Antes de ligar",
+  "goal": "",
+  "it": [
+   [
+    "c",
+    "corte",
+    "EU MONTO · dez pacientes simulados recebendo nota"
+   ],
+   [
+    "s",
+    "Com a ficha, o jeito de conversar e os limites definidos, ainda falta testar. E dá pra usar a própria IA para isso."
+   ],
+   [
+    "s",
+    "Você pede: “simule dez pacientes difíceis, com pressa, com dor, pedindo desconto, e dê nota para cada resposta”. O que falhar, você corrige e testa de novo."
+   ],
+   [
+    "s",
+    "Só então ele vai para o WhatsApp e para a agenda. E na primeira semana, alguém lê as conversas todos os dias, porque teste nenhum é igual a paciente de verdade."
+   ]
+  ]
+ },
+ {
+  "cap": "Depois de marcar",
+  "goal": "",
+  "it": [
+   [
+    "c",
+    "corte",
+    "EU MONTO · confirmação, remarcação e lista de espera na agenda"
+   ],
+   [
+    "s",
+    "Voltando à paciente, marcar foi só o começo. Ela pode esquecer ou precisar trocar o dia."
+   ],
+   [
+    "s",
+    "Um bom agente confirma na véspera, remarca quando for preciso e, se abrir um horário, chama quem está esperando. Cadeira vazia é um dinheiro que não volta, e é isso que o dono mais enxerga."
+   ]
+  ]
+ },
+ {
+  "cap": "E a recepcionista?",
+  "goal": "",
   "it": [
    [
     "c",
@@ -319,117 +312,76 @@ const R = [
    ],
    [
     "s",
-    "Eu não acho que a recepcionista some. Eu acho que muda o trabalho dela."
+    "Você pode estar se perguntando se isso acaba com o emprego da recepcionista. Eu acho que muda o trabalho dela."
    ],
    [
     "s",
-    "Se a máquina responde “quanto custa” cem vezes, sobra tempo pra olhar no olho de quem chegou nervoso."
-   ],
-   [
-    "s",
-    "A tecnologia que vale a pena é a que deixa o atendimento <em>mais humano</em>, não a que esconde o humano atrás de um menu."
-   ],
-   [
-    "s",
-    "Você prefere ser atendido por uma IA na hora, ou por uma pessoa amanhã? Me conta."
-   ],
-   [
-    "s",
-    "Minha aposta é que daqui a alguns anos responder na hora não vai ser diferencial, vai ser o mínimo. Como hoje é ter WhatsApp."
-   ],
-   [
-    "s",
-    "E aí o que diferencia uma clínica volta a ser o de sempre: cuidado, confiança e gente boa atendendo."
+    "Se a máquina responde as perguntas repetidas, sobra tempo para receber bem quem chegou nervoso. A tecnologia vale a pena quando deixa o atendimento mais humano."
    ]
   ]
  },
  {
-  "cap": "Vendendo",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "Como vender",
+  "goal": "",
   "it": [
    [
     "s",
-    "Pra vender: monta a ficha com o site da clínica e manda o dono conversar com o agente. Às dez da noite."
+    "Para vender, não comece explicando inteligência artificial. Monte um agente de demonstração com as informações públicas da clínica e deixe o dono conversar com ele, como se fosse um paciente."
    ],
    [
     "c",
     "tela",
-    "CARD · IMPLANTAÇÃO R$ 5–10 MIL · R$ 1–3 MIL/MÊS · varia com a empresa"
+    "CARD · Projetos do Igor: implantação R$ 5–10 mil + R$ 1–3 mil/mês, varia com a empresa"
    ],
    [
     "s",
-    "Nos meus projetos de IA, a implantação costuma ficar entre cinco e dez mil, mais mil a três mil por mês."
-   ],
-   [
-    "s",
-    "E começa pequeno: primeiro só responder e marcar. Depois confirmação e lista de espera. Cada etapa nova é uma conversa nova sobre valor."
-   ],
-   [
-    "c",
-    "lt",
-    "DEMANDA START · criar e vender"
-   ],
-   [
-    "s",
-    "Agora deixa eu ser direto com você. Ver o agente funcionando é a parte fácil. A parte que trava é outra: <em>pra quem vender, quanto cobrar e o que falar na reunião</em>."
-   ],
-   [
-    "s",
-    "Agente pronto sem cliente não paga conta. Foi por isso que eu criei a <em>Demanda Start</em>: pra ensinar as duas metades, criar e vender."
-   ],
+    "Nos meus projetos de IA, a implantação costuma ficar entre cinco e dez mil reais, mais uma mensalidade de mil a três mil, conforme o tamanho do problema."
+   ]
+  ]
+ },
+ {
+  "cap": "O próximo passo pra você",
+  "goal": "",
+  "it": [
    [
     "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · as 3 etapas: CRIAR · ATRAIR · VENDER"
+    "EU MONTO · Demanda Start: etapas, agentes, plataforma e preço"
    ],
    [
     "s",
-    "São <em>vinte e uma aulas</em>, da instalação até o contrato. Dez pra criar e onze pra vender: oferta, preço, LinkedIn, reunião e objeções."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · os 5 agentes: ATENDIMENTO · FOLLOW-UP · CRM · COBRANÇA · CAIXA RÁPIDO"
+    "E se você pensou “eu conseguiria montar isso, mas não sei como chegar no dono da clínica”, essa é a dúvida mais comum."
    ],
    [
     "s",
-    "Junto vão <em>cinco agentes prontos</em> pra replicar, com guia, prompt e skill. E o CRM com painel já na plataforma, pra você não perder nenhum interessado."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · plataforma rodando (dados fictícios) + comunidade"
+    "Foi por isso que eu criei a <em>Demanda Start</em>. Ela ensina as duas metades do caminho: como criar o agente e como vender esse agente para uma empresa."
    ],
    [
     "s",
-    "Tem suporte, comunidade e um bônus que eu faço questão: <em>dois encontros individuais comigo</em>. Um pra olhar o seu caso e a sua oferta, outro pro caminho até o primeiro cliente."
+    "São vinte e uma aulas, que começam na instalação e vão até o contrato. Junto, você recebe cinco agentes prontos para adaptar e um CRM na própria plataforma, para acompanhar cada interessado."
+   ],
+   [
+    "s",
+    "E você não faz isso sozinho. Tem comunidade, tem suporte e tem dois encontros individuais comigo: um para olhar a sua oferta, e outro para planejar o seu primeiro cliente."
+   ],
+   [
+    "s",
+    "O acesso vale por um ano e sai em doze vezes de noventa e nove e cinquenta e oito. Se você entrar e sentir que não é pra você, tem sete dias para pedir o dinheiro de volta. O link está aqui embaixo."
+   ]
+  ]
+ },
+ {
+  "cap": "Fechamento",
+  "goal": "",
+  "it": [
+   [
+    "s",
+    "Lembra da paciente das dez e quatorze? Ela foi dormir com o horário marcado. No próximo vídeo, eu mostro como ter uma IA assim cuidando da sua própria rotina, o seu Jarvis. Clica aqui."
    ],
    [
     "c",
     "tela",
-    "CARD · 12x R$ 99,58 ou R$ 980 à vista · 1 ano de acesso · 7 dias de garantia"
-   ],
-   [
-    "s",
-    "São doze vezes de <em>noventa e nove e cinquenta e oito</em>, com um ano de acesso. Entrou e não fez sentido? Em até sete dias o dinheiro volta."
-   ],
-   [
-    "s",
-    "Eu não prometo faturamento, porque isso depende de você executar. O que eu entrego é o caminho pronto. Link aqui embaixo: <em>demandainfinita.com/start</em>."
-   ],
-   [
-    "c",
-    "corte",
-    "ROSTO · ritmo rápido, sem recapitular"
-   ],
-   [
-    "s",
-    "Esse agente cuida da agenda da clínica. E se uma IA cuidasse da <em>sua</em>? É o Jarvis, neste vídeo."
-   ],
-   [
-    "c",
-    "tela",
-    "END CARD · 15 s [link]"
+    "END CARD · vídeo do Jarvis"
    ]
   ]
  }
@@ -454,7 +406,7 @@ txt.innerHTML = R.map((b,i)=>{
     const lab = {tela:"TELA",broll:"GRAVAÇÃO",lt:"LEGENDA",corte:"EDIÇÃO",cap:"CAPÍTULO"}[it[1]];
     return `<div class="cue ${it[1]}"><b>${lab}</b><div>${it[2]}</div></div>`;
   }).join("");
-  return `<section class="blk" id="b${i}"><div class="bh"><span class="n">${String(i+1).padStart(2,"0")}</span><h2>${b.cap}</h2><span class="tm">${fmt(starts[i])} · ~${Math.round(b.sec)}s</span></div><p class="goal">${b.goal}</p>${body}</section>`;
+  return `<section class="blk" id="b${i}"><div class="bh"><span class="n">${String(i+1).padStart(2,"0")}</span><h2>${b.cap}</h2><span class="tm">${fmt(starts[i])} · ~${Math.round(b.sec)}s</span></div>${body}</section>`;
 }).join("");
 
 // trilho
@@ -499,7 +451,7 @@ function applyFs(){ document.documentElement.style.setProperty("--fs",fs+"px"); 
 function applySpd(){ $("spd").textContent=speed+" px/s"; store.set("speed",speed); }
 function toggle(cls,btn,key,force){ const on = force!==undefined?force:!document.body.classList.contains(cls); document.body.classList.toggle(cls,on); store.set(key,on); return on; }
 applyFs(); applySpd();
-if(store.get("nocues",false)) { document.body.classList.add("nocues"); }
+if(store.get("nocues",true)) { document.body.classList.add("nocues"); }
 if(store.get("mirror",false)) document.body.classList.add("mirror");
 if(store.get("norail",false)) document.body.classList.add("norail");
 const sync=()=>{ $("tcues").classList.toggle("on",!document.body.classList.contains("nocues")); $("tmir").classList.toggle("on",document.body.classList.contains("mirror")); $("trail").classList.toggle("on",!document.body.classList.contains("norail")); };

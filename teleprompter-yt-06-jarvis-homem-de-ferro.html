@@ -135,349 +135,179 @@ const D = {};
 
 const R = [
  {
-  "cap": "Jarvis",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "A pergunta",
+  "goal": "",
   "it": [
    [
     "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · 0:00 · celular, modo de voz"
+    "EU MONTO · celular ouvindo a pergunta e respondendo"
    ],
    [
     "s",
-    "“Claude, o que eu prometi pra alguém essa semana e ainda não entreguei?”"
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · ritmo da animação acompanha a fala"
+    "Imagina pegar o celular e perguntar: “o que eu prometi pra alguém essa semana e ainda não entreguei?”. E receber a resposta, com o nome da pessoa e o que você ficou devendo."
    ],
    [
     "s",
-    "Imagina fazer essa pergunta pro celular, e ele ir no seu e-mail e na sua agenda pra <em>descobrir</em>."
+    "Quem assistiu Homem de Ferro conhece essa sensação. O Tony Stark fala “Jarvis”, faz um pedido, e a coisa simplesmente acontece."
    ],
    [
     "s",
-    "Todo mundo que viu <em>Homem de Ferro</em> quis isso: o Tony Stark fala “Jarvis”, e a coisa acontece."
+    "Durante muito tempo isso foi efeito de cinema. Hoje dá pra montar uma versão disso com o Claude, sem saber programar. E é isso que eu vou te explicar neste vídeo, em uma ordem bem simples."
    ],
    [
     "s",
-    "Hoje eu vou te mostrar quatro níveis de um Jarvis de verdade, o que as pesquisas dizem sobre a velocidade disso, e pra onde eu acho que a gente está indo. No final tem uma pergunta que me incomoda."
+    "Primeiro, por que isso ficou possível justo agora. Depois, os quatro níveis pra montar o seu. E no final, o que isso muda no nosso trabalho."
    ]
   ]
  },
  {
-  "cap": "De responder para fazer",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "Por que agora",
+  "goal": "",
   "it": [
    [
-    "c",
-    "tela",
-    "ANIMAÇÃO · três fases: 1 PERGUNTA E RESPOSTA · 2 AJUDA A FAZER · 3 FAZ E TE MOSTRA"
+    "s",
+    "Vamos começar pelo motivo. Até pouco tempo, a inteligência artificial só respondia. Você perguntava, ela escrevia, e o trabalho continuava sendo seu."
    ],
    [
     "s",
-    "Até pouco tempo, a gente usava inteligência artificial como um <em>Google que conversa</em>. Você pergunta, ela responde, e o trabalho continua sendo seu."
-   ],
-   [
-    "s",
-    "Depois veio o copiloto: ela ajuda enquanto você faz."
-   ],
-   [
-    "s",
-    "Agora está começando a terceira fase. Você diz o <em>resultado</em> que quer, ela faz o caminho, e volta pra você aprovar."
-   ],
-   [
-    "s",
-    "É a diferença entre ter um manual e ter um <em>assistente</em>. E o Jarvis do filme sempre foi o terceiro."
-   ]
-  ]
- },
- {
-  "cap": "A velocidade disso",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
-  "it": [
-   [
-    "c",
-    "lt",
-    "O QUE AS PESQUISAS MOSTRAM"
-   ],
-   [
-    "s",
-    "E não é impressão. Tem um laboratório chamado METR que mede uma coisa muito específica: qual o <em>tamanho da tarefa</em> que uma IA consegue terminar sozinha, medido em tempo de um profissional humano, acertando metade das vezes."
+    "O que está mudando é que ela começou a fazer. E duas coisas explicam essa mudança."
    ],
    [
     "c",
     "tela",
-    "CARD · METR · o tamanho da tarefa dobrava a cada ~7 meses (2019–2025); desde 2023, a cada ~4 meses · metr.org, jan/2026"
+    "CARD · METR: o tamanho da tarefa dobra a cada ~4 meses desde 2023 (principalmente programação, 50% de acerto)"
    ],
    [
     "s",
-    "Entre 2019 e 2025, esse tamanho dobrava a cada sete meses, mais ou menos. Olhando só de 2023 pra cá, dobra a cada <em>quatro</em>."
-   ],
-   [
-    "s",
-    "Com a ressalva: eles medem principalmente tarefa de programação e tecnologia, e metade das vezes ainda significa errar a outra metade."
-   ],
-   [
-    "s",
-    "O segundo número é o preço. A universidade de Stanford mostrou que o custo de usar uma IA do nível do ChatGPT de 2022 caiu mais de <em>duzentas e oitenta vezes</em> em menos de dois anos."
+    "A primeira é o tamanho da tarefa. Um laboratório chamado METR mede até onde uma IA consegue ir sozinha. Desde 2023, o tamanho da tarefa que ela termina vem dobrando mais ou menos a cada quatro meses. Esse teste olha principalmente para programação, e conta como sucesso acertar metade das vezes, mas a direção é muito clara."
    ],
    [
     "c",
     "tela",
-    "CARD · custo de uso no nível GPT-3.5 caiu mais de 280× entre nov/2022 e out/2024 · Stanford AI Index 2025"
+    "CARD · Stanford AI Index 2025: custo no nível GPT-3.5 caiu mais de 280× entre nov/2022 e out/2024"
    ],
    [
     "s",
-    "Junta as duas curvas: ela faz tarefas cada vez <em>maiores</em>, por um preço cada vez <em>menor</em>. É por isso que o Jarvis saiu do cinema."
+    "A segunda é o preço. A universidade de Stanford mostrou que usar uma IA do nível do primeiro ChatGPT ficou mais de duzentas e oitenta vezes mais barato em menos de dois anos."
    ],
    [
     "s",
-    "Mas olha esse terceiro dado, que quase ninguém fala. A Anthropic analisou um milhão de conversas no Claude: em cinquenta e dois por cento, a pessoa estava usando a IA <em>junto</em> com ela, aprendendo e revisando. Em quarenta e cinco, mandando fazer."
-   ],
-   [
-    "c",
-    "tela",
-    "CARD · Claude.ai: 52% colaboração × 45% automação · Anthropic Economic Index, jan/2026 (dados de nov/2025)"
-   ],
-   [
-    "s",
-    "Ou seja, a ferramenta já faz muita coisa. A maioria ainda está aprendendo a <em>delegar</em>. E delegar é o que os quatro níveis ensinam."
+    "Ou seja, ela consegue fazer mais, e custa menos. Por isso o Jarvis saiu do filme. Só que ele não nasce pronto. Você constrói como quem treina um assistente novo, um nível de cada vez."
    ]
   ]
  },
  {
   "cap": "Nível 1: enxergar",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "goal": "",
   "it": [
    [
     "c",
-    "lt",
-    "NÍVEL 1 · ENXERGAR"
-   ],
-   [
-    "s",
-    "Nível um é <em>enxergar</em>. Pensa num assistente no primeiro dia: antes de fazer qualquer coisa, ele precisa saber o que está acontecendo. E a sua vida de trabalho está espalhada: um pedaço no e-mail, um na agenda, outro num documento que você nem lembra."
-   ],
-   [
-    "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · conectores › Gmail e Google Agenda (grátis permite 1; para os dois, plano pago)"
+    "EU MONTO · conectores de e-mail e agenda sendo ligados"
    ],
    [
     "s",
-    "Você conecta o e-mail e a agenda. E aqui está o erro de quase todo mundo: perguntar o que o aplicativo já responde, tipo “qual a minha próxima reunião”. Isso é usar um assistente como despertador."
+    "No primeiro dia, um assistente não faz nada antes de entender a sua rotina. Então o primeiro nível é deixar o Claude enxergar."
    ],
    [
     "s",
-    "Faz pergunta que <em>cruza informação</em>. Primeira: “quem está esperando resposta minha há mais de três dias, e qual dessas demoras pode me custar dinheiro?”"
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · ritmo da animação acompanha a fala"
+    "Você faz isso ligando os chamados conectores, que dão acesso ao seu e-mail e à sua agenda. No plano grátis dá pra ligar um, e nos planos pagos dá pra ligar os dois."
    ],
    [
     "s",
-    "Segunda: “olhando a minha agenda da semana, quais reuniões poderiam ter sido uma mensagem?”"
+    "Depois disso, vem o segredo desse nível: não pergunte o que o aplicativo já te mostra. Pergunte o que exige juntar informação."
    ],
    [
     "s",
-    "Terceira, a minha preferida: “com base nas duas últimas semanas, o que eu digo que é prioridade e não está recebendo o meu tempo?”"
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · pausar na resposta e reagir"
-   ],
-   [
-    "s",
-    "Essa é a que dói. Porque aí ele não está só buscando: está te mostrando um <em>padrão</em> que você não vê, porque você está dentro dele."
-   ],
-   [
-    "s",
-    "É o tipo de resposta que ninguém do seu time teria coragem de te dar."
-   ],
-   [
-    "s",
-    "Quando eu confio no que ele <em>lê</em>, eu subo de nível. Se ele errou nome ou data aqui, não adianta mandar ele agir."
+    "Por exemplo: “o que eu digo que é prioridade e não está recebendo o meu tempo?”. Para responder, ele precisa cruzar o que você escreve com o que está na sua agenda. E é aí que aparece um padrão que você, de dentro da rotina, não consegue ver."
    ]
   ]
  },
  {
   "cap": "Nível 2: preparar",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "goal": "",
   "it": [
    [
     "c",
-    "lt",
-    "NÍVEL 2 · PREPARAR"
-   ],
-   [
-    "s",
-    "Nível dois é <em>preparar</em>. Aqui ele deixa de responder pergunta e passa a te entregar um trabalho pronto. É a diferença entre o estagiário que acha o arquivo e o que já chega com a pasta montada."
-   ],
-   [
-    "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · PEDIDO NA TELA · “Tenho reunião às 15h. Leia o histórico de e-mails com essa pessoa, pesquise a empresa e me entregue uma página: o que ela quer, o que eu prometi, três perguntas e o que pode fazer essa conversa dar errado. Separe o que é fato do que é suposição sua.”"
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · resultado na tela, rolando devagar"
+    "EU MONTO · pedido da reunião e a página ficando pronta"
    ],
    [
     "s",
-    "Num pedido só: ele leu, pesquisou, organizou e escreveu. Feito na mão, isso é meia manhã que quase ninguém tira, e por isso a gente entra em reunião no improviso."
+    "Quando você confia no que ele lê, dá pra pedir o próximo passo: que ele prepare as coisas pra você."
    ],
    [
     "s",
-    "Olha a última frase do pedido: <em>separe o que é fato do que é suposição</em>. Sem isso, ele pode te entregar um chute com cara de certeza."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · PEDIDO 2 · “Agora faça o papel do cliente e levante as três objeções mais difíceis. Responda mal de propósito se a minha resposta for fraca.”"
+    "Pensa numa reunião marcada para as três da tarde. Você pede assim: “leia o que já conversamos com essa pessoa, pesquise a empresa dela e me entregue uma página com o que ela quer, o que eu prometi e três perguntas para fazer. Separe o que é fato do que é suposição sua.”"
    ],
    [
     "s",
-    "E aqui é onde quase ninguém vai: você <em>treina</em> com ele antes da reunião. Ele vira o cliente desconfiado, e você erra de graça."
+    "Em um único pedido, ele lê, pesquisa e organiza. E aquela última frase é importante, porque impede que um palpite chegue pra você com cara de certeza."
    ],
    [
     "s",
-    "Um assistente bom entrega a informação. Um ótimo te avisa da armadilha."
+    "Com a página pronta, você ainda pode pedir que ele faça o papel do cliente e levante as objeções mais difíceis. Assim você treina antes, e chega na reunião sabendo o que responder."
    ]
   ]
  },
  {
   "cap": "Nível 3: agir",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "goal": "",
   "it": [
    [
     "c",
-    "lt",
-    "NÍVEL 3 · AGIR"
-   ],
-   [
-    "s",
-    "Nível três é <em>agir</em>. Até aqui ele lia e escrevia. Agora, com a extensão do Claude no Chrome, nos planos pagos, ele <em>abre site, clica e preenche formulário</em> como você faria."
-   ],
-   [
-    "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · “Visite o site de 3 concorrentes. Monte uma tabela com oferta, preço, promessa principal e como pedem contato. Onde não houver informação, escreva que não informa. Depois me diga o que nenhum deles oferece.”"
+    "EU MONTO · navegador abrindo três sites e montando a tabela"
    ],
    [
     "s",
-    "Ele abre um site, depois o outro, vai lendo e anotando, sozinho."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · ritmo da animação acompanha a fala"
+    "Até aqui ele leu e escreveu. No terceiro nível, ele passa a mexer nas coisas."
    ],
    [
     "s",
-    "A tabela é útil. Mas o ouro está na última linha: <em>o que nenhum deles oferece</em>. Isso deixa de ser pesquisa e vira estratégia."
+    "Isso é feito com o Claude no Chrome, que é dos planos pagos. Ele abre sites, clica e preenche formulários no seu navegador."
    ],
    [
     "s",
-    "Outro que vale muito: abrir um cadastro chato, daqueles com vinte campos, e mandar preencher com os dados de um documento seu, <em>sem enviar</em>. Você confere e aperta o botão."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · formulário de EXEMPLO sendo preenchido, parando antes de enviar"
+    "Um bom primeiro pedido é: “visite o site de três concorrentes, monte uma tabela com o que cada um oferece e me diga o que nenhum deles está oferecendo”. A tabela economiza a sua tarde, e a última pergunta já vira ideia de negócio."
    ],
    [
     "s",
-    "E atenção: aqui o erro custa mais caro, porque ele mexe no mundo de verdade. Página da internet pode ter instrução escondida tentando enganar a IA. Por isso eu deixo a <em>aprovação manual</em> ligada e não solto ele em banco nem em sistema sensível."
-   ],
-   [
-    "c",
-    "tela",
-    "CARD · Claude no Chrome: planos pagos · compras e criação de contas bloqueadas · Claude Help Center"
-   ],
-   [
-    "s",
-    "Se quiser os pedidos que eu citei aqui, comenta <em>JARVIS</em>."
+    "Só que, quando ele age, o erro custa mais caro. Por isso, deixe ligada a opção de aprovar cada ação, e não entregue pra ele o que é sensível, como o banco. A lógica é a mesma de um funcionário novo: a confiança aumenta aos poucos."
    ]
   ]
  },
  {
   "cap": "Nível 4: antecipar",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "goal": "",
   "it": [
    [
     "c",
-    "lt",
-    "NÍVEL 4 · ANTECIPAR"
-   ],
-   [
-    "s",
-    "Nível quatro é <em>antecipar</em>, e é onde vira filme. Nos três primeiros, nada acontece se você não lembrar de pedir. Aqui, ele <em>chega trabalhando</em>."
-   ],
-   [
-    "s",
-    "Sabe o que um presidente de empresa tem e a gente não? Um chefe de gabinete: alguém que chega antes, lê tudo e diz “hoje o que importa é isso”."
-   ],
-   [
-    "c",
     "corte",
-    "EU MONTO · animação com selo EXEMPLO · PEDIDO NA TELA · “Todo dia útil às 7h: minhas reuniões com o que preciso saber de cada uma, quem espera resposta com rascunho pronto, o que vence hoje e a UMA coisa que não posso deixar passar. Se nada for urgente, diga que não há nada. Não envie nada.”"
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · criando a tarefa agendada e rodando uma vez"
+    "EU MONTO · relógio marcando 7h e o resumo chegando no celular"
    ],
    [
     "s",
-    "Repara em <em>“se nada for urgente, diga que não há nada”</em>. Sem isso, ele inventa urgência, você para de ler em uma semana e o Jarvis morre."
+    "Nos três primeiros níveis, nada acontece se você não pedir. No quarto, ele começa antes de você."
    ],
    [
     "s",
-    "Na sexta tem a segunda tarefa: “o que eu prometi esta semana e não cumpri, e o que você sugere parar de fazer?”"
+    "Você escreve o pedido uma vez e agenda: “todo dia útil às sete, me mostre as reuniões, quem espera uma resposta minha e a única coisa que eu não posso deixar passar. Se não houver nada urgente, diga que não há nada.”"
    ],
    [
     "s",
-    "Roda na nuvem, mesmo com o computador desligado, nos planos pagos. O que usa o Chrome ou arquivo do seu computador precisa dele ligado. E se um aplicativo exigir aprovação, a tarefa pode ficar esperando você."
-   ],
-   [
-    "c",
-    "tela",
-    "CARD · tarefas agendadas rodam remotamente · planos pagos · Claude Help Center"
+    "A partir daí, o resumo chega sozinho, mesmo com o computador desligado, nos planos pagos. É como ter um chefe de gabinete que chega antes de você e separa o que importa."
    ],
    [
     "s",
-    "Os quatro níveis em uma frase: ele <em>vê</em>, <em>prepara</em>, <em>faz</em> e <em>chega antes</em>. E não pule degrau: cada um só funciona se você confiou no anterior."
+    "Repara na ordem: primeiro ele enxerga, depois prepara, depois age, e só então se antecipa. Cada nível se apoia no anterior. Se você pular direto para o último, vai automatizar uma coisa em que ainda não confia."
    ]
   ]
  },
  {
-  "cap": "O pedido em 4 partes",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
-  "it": [
-   [
-    "c",
-    "tela",
-    "CARD · C contexto · A ação · F freio · E entrega"
-   ],
-   [
-    "s",
-    "Pra qualquer nível, usa o <em>CAFÉ</em>. <em>Contexto</em>: quem você é e o que está acontecendo. <em>Ação</em>: o que fazer, passo a passo. <em>Freio</em>: o que ele não pode fazer sem te perguntar. <em>Entrega</em>: em que formato você quer receber."
-   ],
-   [
-    "s",
-    "Quase todo mundo escreve só a ação. O <em>freio</em> é o que separa assistente de acidente."
-   ]
-  ]
- },
- {
-  "cap": "Para onde a gente vai",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "O que muda no nosso trabalho",
+  "goal": "",
   "it": [
    [
     "c",
@@ -486,118 +316,70 @@ const R = [
    ],
    [
     "s",
-    "Agora, o que eu penso disso tudo."
-   ],
-   [
-    "s",
-    "Se a tarefa que a máquina termina sozinha continuar crescendo nesse ritmo, o que hoje é pedir um resumo pode virar pedir um <em>projeto</em>. Não sei em quanto tempo, e desconfia de quem diz que sabe."
-   ],
-   [
-    "s",
-    "A Sequoia, um dos maiores fundos do mundo, aposta que a próxima empresa de um trilhão vai vender o <em>trabalho feito</em>, e não o programa. Pela conta deles, pra cada dólar gasto em software, seis são gastos em serviço."
+    "E quando tudo isso está funcionando, aparece uma pergunta. Se ele lê, prepara, age e avisa, o que sobra pra mim?"
    ],
    [
     "c",
     "tela",
-    "CARD · “para cada US$ 1 em software, US$ 6 em serviços” (estimativa do fundo) · Sequoia, “Services: The New Software”, 2026"
+    "CARD · Anthropic Economic Index, jan/2026: Claude.ai, 52% colaboração × 45% automação (nov/2025)"
    ],
    [
     "s",
-    "Se isso for verdade, o emprego não some de um dia pro outro. O que muda primeiro é <em>o que vale dinheiro</em>. Executar fica barato. Decidir o que fazer, assumir a responsabilidade e cuidar de gente fica caro."
+    "Por enquanto, a maioria das pessoas ainda trabalha junto com a IA. Um estudo da própria Anthropic mostrou que, nas conversas do Claude, um pouco mais da metade era de colaboração, e quarenta e cinco por cento era a pessoa mandando fazer."
    ],
    [
     "s",
-    "E a pergunta que me incomoda é essa: se uma máquina fizer a sua tarefa, <em>o que sobra é o que você queria estar fazendo?</em>"
+    "A minha opinião é que essa balança vai se mover. E quando executar ficar barato, o que ganha valor é decidir o que vale a pena fazer, assumir a responsabilidade e cuidar das pessoas."
    ],
    [
     "s",
-    "Me responde nos comentários. Eu quero muito ler."
+    "Então o Jarvis não serve pra você pensar menos. Serve pra você parar de gastar a cabeça lembrando do que prometeu, e usar ela no que só você resolve."
    ]
   ]
  },
  {
-  "cap": "Como ganhar dinheiro com isso",
-  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
+  "cap": "O próximo passo pra você",
+  "goal": "",
+  "it": [
+   [
+    "c",
+    "corte",
+    "EU MONTO · Demanda Start: etapas, agentes, plataforma e preço"
+   ],
+   [
+    "s",
+    "Agora, talvez você tenha pensado: “muita empresa pagaria por isso”. Pagaria mesmo. Mas montar é só uma parte. A que costuma travar é saber para quem oferecer, quanto cobrar e o que falar na reunião."
+   ],
+   [
+    "s",
+    "Foi por isso que eu criei a <em>Demanda Start</em>. Ela ensina as duas metades do caminho: como criar o agente e como vender esse agente para uma empresa."
+   ],
+   [
+    "s",
+    "São vinte e uma aulas, que começam na instalação e vão até o contrato. Junto, você recebe cinco agentes prontos para adaptar e um CRM na própria plataforma, para acompanhar cada interessado."
+   ],
+   [
+    "s",
+    "E você não faz isso sozinho. Tem comunidade, tem suporte e tem dois encontros individuais comigo: um para olhar a sua oferta, e outro para planejar o seu primeiro cliente."
+   ],
+   [
+    "s",
+    "O acesso vale por um ano e sai em doze vezes de noventa e nove e cinquenta e oito. Se você entrar e sentir que não é pra você, tem sete dias para pedir o dinheiro de volta. O link está aqui embaixo."
+   ]
+  ]
+ },
+ {
+  "cap": "Fechamento",
+  "goal": "",
   "it": [
    [
     "s",
-    "E se você quer transformar isso em negócio, não venda “um Jarvis”. Venda <em>um resultado</em>."
+    "Se for começar por um serviço, comece por um que mostre resultado rápido em dinheiro, como a cobrança. No próximo vídeo eu te explico como esse agente funciona. É só clicar aqui."
    ],
    [
     "c",
     "tela",
-    "CARD · 3 PERGUNTAS: a empresa já paga por isso? · se repete toda semana? · dá pra conferir se ficou certo?"
-   ],
-   [
-    "s",
-    "Três perguntas. A empresa já paga alguém pra isso? Se repete toda semana? E dá pra conferir se ficou certo? Três sins, você tem um serviço."
-   ],
-   [
-    "c",
-    "lt",
-    "DEMANDA START · criar e vender"
-   ],
-   [
-    "s",
-    "Agora deixa eu ser direto com você. Ver o agente funcionando é a parte fácil. A parte que trava é outra: <em>pra quem vender, quanto cobrar e o que falar na reunião</em>."
-   ],
-   [
-    "s",
-    "Agente pronto sem cliente não paga conta. Foi por isso que eu criei a <em>Demanda Start</em>: pra ensinar as duas metades, criar e vender."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · as 3 etapas: CRIAR · ATRAIR · VENDER"
-   ],
-   [
-    "s",
-    "São <em>vinte e uma aulas</em>, da instalação até o contrato. Dez pra criar e onze pra vender: oferta, preço, LinkedIn, reunião e objeções."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · os 5 agentes: ATENDIMENTO · FOLLOW-UP · CRM · COBRANÇA · CAIXA RÁPIDO"
-   ],
-   [
-    "s",
-    "Junto vão <em>cinco agentes prontos</em> pra replicar, com guia, prompt e skill. E o CRM com painel já na plataforma, pra você não perder nenhum interessado."
-   ],
-   [
-    "c",
-    "corte",
-    "EU MONTO · animação com selo EXEMPLO · plataforma rodando (dados fictícios) + comunidade"
-   ],
-   [
-    "s",
-    "Tem suporte, comunidade e um bônus que eu faço questão: <em>dois encontros individuais comigo</em>. Um pra olhar o seu caso e a sua oferta, outro pro caminho até o primeiro cliente."
-   ],
-   [
-    "c",
-    "tela",
-    "CARD · 12x R$ 99,58 ou R$ 980 à vista · 1 ano de acesso · 7 dias de garantia"
-   ],
-   [
-    "s",
-    "São doze vezes de <em>noventa e nove e cinquenta e oito</em>, com um ano de acesso. Entrou e não fez sentido? Em até sete dias o dinheiro volta."
-   ],
-   [
-    "s",
-    "Eu não prometo faturamento, porque isso depende de você executar. O que eu entrego é o caminho pronto. Link aqui embaixo: <em>demandainfinita.com/start</em>."
-   ],
-   [
-    "c",
-    "corte",
-    "ROSTO · ritmo rápido, sem recapitular"
-   ],
-   [
-    "s",
-    "E o primeiro resultado que eu venderia é o que traz dinheiro parado de volta: o agente de cobrança. É esse vídeo aqui."
-   ],
-   [
-    "c",
-    "tela",
-    "END CARD · 15 s [link]"
+    "END CARD · vídeo da cobrança"
    ]
   ]
  }
@@ -622,7 +404,7 @@ txt.innerHTML = R.map((b,i)=>{
     const lab = {tela:"TELA",broll:"GRAVAÇÃO",lt:"LEGENDA",corte:"EDIÇÃO",cap:"CAPÍTULO"}[it[1]];
     return `<div class="cue ${it[1]}"><b>${lab}</b><div>${it[2]}</div></div>`;
   }).join("");
-  return `<section class="blk" id="b${i}"><div class="bh"><span class="n">${String(i+1).padStart(2,"0")}</span><h2>${b.cap}</h2><span class="tm">${fmt(starts[i])} · ~${Math.round(b.sec)}s</span></div><p class="goal">${b.goal}</p>${body}</section>`;
+  return `<section class="blk" id="b${i}"><div class="bh"><span class="n">${String(i+1).padStart(2,"0")}</span><h2>${b.cap}</h2><span class="tm">${fmt(starts[i])} · ~${Math.round(b.sec)}s</span></div>${body}</section>`;
 }).join("");
 
 // trilho
@@ -670,7 +452,7 @@ function applyFs(){ document.documentElement.style.setProperty("--fs",fs+"px"); 
 function applySpd(){ $("spd").textContent=speed+" px/s"; store.set("speed",speed); }
 function toggle(cls,btn,key,force){ const on = force!==undefined?force:!document.body.classList.contains(cls); document.body.classList.toggle(cls,on); store.set(key,on); return on; }
 applyFs(); applySpd();
-if(store.get("nocues",false)) { document.body.classList.add("nocues"); }
+if(store.get("nocues",true)) { document.body.classList.add("nocues"); }
 if(store.get("mirror",false)) document.body.classList.add("mirror");
 if(store.get("norail",false)) document.body.classList.add("norail");
 const sync=()=>{ $("tcues").classList.toggle("on",!document.body.classList.contains("nocues")); $("tmir").classList.toggle("on",document.body.classList.contains("mirror")); $("trail").classList.toggle("on",!document.body.classList.contains("norail")); };
