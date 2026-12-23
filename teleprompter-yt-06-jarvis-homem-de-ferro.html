@@ -126,7 +126,7 @@ body.noguide #guide{display:none}
 <div id="pack"><div class="box">
   <div class="hdr"><h2>Pacote de publicação</h2><button class="btn" id="cpack">Fechar (Esc)</button></div>
 
-  <h3>Títulos (escolha 1)</h3><ol><li><b>O Jarvis do Homem de Ferro Já Existe? Testei no Claude</b><br><span class="muted">Recomendado: pergunta + filme + ferramenta. Exige as demos gravadas de verdade.</span></li><li><b>Jarvis com Claude: Os 4 Níveis Que Quase Ninguém Usa</b><br><span class="muted">Lista, segura retenção.</span></li><li><b>A IA Parou de Responder e Começou a Fazer</b><br><span class="muted">Mais reflexivo, para teste A/B.</span></li><li><b>Thumb A: ELE FAZ SOZINHO</b><br><span class="muted">Rosto + celular + holograma azul original, sem nada da Marvel.</span></li><li><b>Thumb B: NÍVEL 4</b><br><span class="muted">Rosto + quatro degraus, o último aceso.</span></li></ol><h3>Descrição <button class="btn copy" data-copy="desc">Copiar</button></h3><pre id="desc"></pre><p class="muted">Capítulos estimados pela fala (155 palavras/min). Ajuste pelos tempos reais depois da edição.</p><h3>Comentário fixado <button class="btn copy" data-copy="pin">Copiar</button></h3><pre id="pin"></pre><table id="fontes" style="display:none"></table><div class="warn"><b>Antes de gravar:</b> Grave as demos antes; corte o que não funcionar. A parte “Para onde a gente vai” é opinião escrita por mim: fale só o que você concorda. Nada de cena ou áudio do filme.</div><h3>Atalhos do teleprompter</h3>
+  <h3>Títulos (escolha 1)</h3><ol><li><b>O Jarvis do Homem de Ferro Já Existe? Veja com o Claude</b><br><span class="muted">Recomendado: pergunta + filme + ferramenta. Exige as demos gravadas de verdade.</span></li><li><b>Jarvis com Claude: Os 4 Níveis Que Quase Ninguém Usa</b><br><span class="muted">Lista, segura retenção.</span></li><li><b>A IA Parou de Responder e Começou a Fazer</b><br><span class="muted">Mais reflexivo, para teste A/B.</span></li><li><b>Thumb A: ELE FAZ SOZINHO</b><br><span class="muted">Rosto + celular + holograma azul original, sem nada da Marvel.</span></li><li><b>Thumb B: NÍVEL 4</b><br><span class="muted">Rosto + quatro degraus, o último aceso.</span></li></ol><h3>Descrição <button class="btn copy" data-copy="desc">Copiar</button></h3><pre id="desc"></pre><p class="muted">Capítulos estimados pela fala (155 palavras/min). Ajuste pelos tempos reais depois da edição.</p><h3>Comentário fixado <button class="btn copy" data-copy="pin">Copiar</button></h3><pre id="pin"></pre><table id="fontes" style="display:none"></table><div class="warn"><b>Para gravar:</b> é só ler. As demonstrações são animações de exemplo feitas na edição. A parte de reflexão é opinião escrita por mim: fale só o que você concorda.</div><h3>Atalhos do teleprompter</h3>
   <p class="muted">Espaço: rolar/pausar · ↑ ↓ velocidade · = − fonte · ← → capítulo anterior/próximo · 1–9 pula pro capítulo · C marcações · M espelho · L capítulos · G linha de leitura · P pacote · Home volta ao início</p>
 </div></div>
 
@@ -136,12 +136,12 @@ const D = {};
 const R = [
  {
   "cap": "Jarvis",
-  "goal": "Prova em 5 s, pergunta plantada antes de 0:40. Demo real.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
-    "tela",
-    "0:00 · GRAVAÇÃO REAL · celular, modo de voz"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · 0:00 · celular, modo de voz"
    ],
    [
     "s",
@@ -149,12 +149,12 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "deixe a resposta tocar por uns 8 segundos (cubra nomes)"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · ritmo da animação acompanha a fala"
    ],
    [
     "s",
-    "Essa pergunta eu não consigo responder de cabeça. Ele foi no meu e-mail e na minha agenda e <em>descobriu</em>."
+    "Imagina fazer essa pergunta pro celular, e ele ir no seu e-mail e na sua agenda pra <em>descobrir</em>."
    ],
    [
     "s",
@@ -168,7 +168,7 @@ const R = [
  },
  {
   "cap": "De responder para fazer",
-  "goal": "A tese. Uma analogia e um contraste.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
@@ -195,7 +195,7 @@ const R = [
  },
  {
   "cap": "A velocidade disso",
-  "goal": "Os dados. Um card por número, com a ressalva dita em voz alta.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
@@ -249,7 +249,7 @@ const R = [
  },
  {
   "cap": "Nível 1: enxergar",
-  "goal": "Conectores + 3 perguntas que cruzam fontes. Fechar com o critério pra subir de nível.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
@@ -262,8 +262,8 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "GRAVAÇÃO · conectores › Gmail e Google Agenda (grátis permite 1; para os dois, plano pago)"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · conectores › Gmail e Google Agenda (grátis permite 1; para os dois, plano pago)"
    ],
    [
     "s",
@@ -275,8 +275,8 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "GRAVAÇÃO REAL · deixar a resposta aparecer"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · ritmo da animação acompanha a fala"
    ],
    [
     "s",
@@ -288,16 +288,16 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "GRAVAÇÃO REAL · pausar na resposta e reagir"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · pausar na resposta e reagir"
    ],
    [
     "s",
-    "Essa dói. Porque agora ele não está só buscando: está te mostrando um <em>padrão</em> que você não vê, porque você está dentro dele."
+    "Essa é a que dói. Porque aí ele não está só buscando: está te mostrando um <em>padrão</em> que você não vê, porque você está dentro dele."
    ],
    [
     "s",
-    "[CONTE O QUE TE SURPREENDEU]"
+    "É o tipo de resposta que ninguém do seu time teria coragem de te dar."
    ],
    [
     "s",
@@ -307,7 +307,7 @@ const R = [
  },
  {
   "cap": "Nível 2: preparar",
-  "goal": "Um pedido, várias etapas, depois uma segunda rodada em que ele discorda de você.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
@@ -320,13 +320,13 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "PEDIDO NA TELA · “Tenho reunião às 15h. Leia o histórico de e-mails com essa pessoa, pesquise a empresa e me entregue uma página: o que ela quer, o que eu prometi, três perguntas e o que pode fazer essa conversa dar errado. Separe o que é fato do que é suposição sua.”"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · PEDIDO NA TELA · “Tenho reunião às 15h. Leia o histórico de e-mails com essa pessoa, pesquise a empresa e me entregue uma página: o que ela quer, o que eu prometi, três perguntas e o que pode fazer essa conversa dar errado. Separe o que é fato do que é suposição sua.”"
    ],
    [
     "c",
-    "tela",
-    "GRAVAÇÃO · resultado na tela, rolando devagar"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · resultado na tela, rolando devagar"
    ],
    [
     "s",
@@ -338,8 +338,8 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "PEDIDO 2 · “Agora faça o papel do cliente e levante as três objeções mais difíceis. Responda mal de propósito se a minha resposta for fraca.”"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · PEDIDO 2 · “Agora faça o papel do cliente e levante as três objeções mais difíceis. Responda mal de propósito se a minha resposta for fraca.”"
    ],
    [
     "s",
@@ -353,7 +353,7 @@ const R = [
  },
  {
   "cap": "Nível 3: agir",
-  "goal": "Claude no Chrome: clica e preenche. Plano pago, aprovação manual ligada.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
@@ -366,17 +366,17 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "GRAVAÇÃO REAL · “Visite o site de 3 concorrentes. Monte uma tabela com oferta, preço, promessa principal e como pedem contato. Onde não houver informação, escreva que não informa. Depois me diga o que nenhum deles oferece.”"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · “Visite o site de 3 concorrentes. Monte uma tabela com oferta, preço, promessa principal e como pedem contato. Onde não houver informação, escreva que não informa. Depois me diga o que nenhum deles oferece.”"
    ],
    [
     "s",
-    "Olha o cursor andando sozinho."
+    "Ele abre um site, depois o outro, vai lendo e anotando, sozinho."
    ],
    [
     "c",
-    "tela",
-    "acelerar a gravação e mostrar o tempo real no canto"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · ritmo da animação acompanha a fala"
    ],
    [
     "s",
@@ -388,8 +388,8 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "GRAVAÇÃO · formulário de EXEMPLO sendo preenchido, parando antes de enviar"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · formulário de EXEMPLO sendo preenchido, parando antes de enviar"
    ],
    [
     "s",
@@ -402,13 +402,13 @@ const R = [
    ],
    [
     "s",
-    "Se quiser os pedidos que estou usando, comenta <em>JARVIS</em>."
+    "Se quiser os pedidos que eu citei aqui, comenta <em>JARVIS</em>."
    ]
   ]
  },
  {
   "cap": "Nível 4: antecipar",
-  "goal": "Tarefa agendada: o chefe de gabinete. É o clímax.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
@@ -425,13 +425,13 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "PEDIDO NA TELA · “Todo dia útil às 7h: minhas reuniões com o que preciso saber de cada uma, quem espera resposta com rascunho pronto, o que vence hoje e a UMA coisa que não posso deixar passar. Se nada for urgente, diga que não há nada. Não envie nada.”"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · PEDIDO NA TELA · “Todo dia útil às 7h: minhas reuniões com o que preciso saber de cada uma, quem espera resposta com rascunho pronto, o que vence hoje e a UMA coisa que não posso deixar passar. Se nada for urgente, diga que não há nada. Não envie nada.”"
    ],
    [
     "c",
-    "tela",
-    "GRAVAÇÃO · criando a tarefa agendada e rodando uma vez"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · criando a tarefa agendada e rodando uma vez"
    ],
    [
     "s",
@@ -458,7 +458,7 @@ const R = [
  },
  {
   "cap": "O pedido em 4 partes",
-  "goal": "Ferramenta para o espectador levar.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
@@ -477,12 +477,12 @@ const R = [
  },
  {
   "cap": "Para onde a gente vai",
-  "goal": "Reflexão. É opinião: ajuste com a sua voz.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "c",
     "corte",
-    "ROSTO · câmera fechada, sem música"
+    "ROSTO · câmera fechada"
    ],
    [
     "s",
@@ -517,7 +517,7 @@ const R = [
  },
  {
   "cap": "Como ganhar dinheiro com isso",
-  "goal": "Critérios práticos + Start + ponte.",
+  "goal": "Só ler olhando pra câmera. As demonstrações entram na edição.",
   "it": [
    [
     "s",
@@ -547,8 +547,8 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "TELA · as 3 etapas: CRIAR · ATRAIR · VENDER"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · as 3 etapas: CRIAR · ATRAIR · VENDER"
    ],
    [
     "s",
@@ -556,8 +556,8 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "TELA · os 5 agentes: ATENDIMENTO · FOLLOW-UP · CRM · COBRANÇA · CAIXA RÁPIDO"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · os 5 agentes: ATENDIMENTO · FOLLOW-UP · CRM · COBRANÇA · CAIXA RÁPIDO"
    ],
    [
     "s",
@@ -565,8 +565,8 @@ const R = [
    ],
    [
     "c",
-    "tela",
-    "TELA · plataforma rodando (dados fictícios) + comunidade"
+    "corte",
+    "EU MONTO · animação com selo EXEMPLO · plataforma rodando (dados fictícios) + comunidade"
    ],
    [
     "s",
