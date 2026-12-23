@@ -3,7 +3,7 @@
 <head><meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teleprompter · O agente que marca consulta às 22h</title>
+<title>Teleprompter · A recepção que não fecha: agente para clínica</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -107,7 +107,7 @@ body.noguide #guide{display:none}
 <body>
 
 <div id="bar">
-  <div class="ttl">O agente que marca consulta às 22h<small id="dur"></small></div>
+  <div class="ttl">A recepção que não fecha: agente para clínica<small id="dur"></small></div>
   <button class="btn" id="play">▶ Rolar</button>
   <button class="btn" id="slow" title="Mais devagar (↓)">−</button><span class="val" id="spd"></span><button class="btn" id="fast" title="Mais rápido (↑)">+</button>
   <button class="btn" id="fmin" title="Fonte menor (-)">A−</button><span class="val" id="fsz"></span><button class="btn" id="fmax" title="Fonte maior (=)">A+</button>
@@ -126,7 +126,7 @@ body.noguide #guide{display:none}
 <div id="pack"><div class="box">
   <div class="hdr"><h2>Pacote de publicação</h2><button class="btn" id="cpack">Fechar (Esc)</button></div>
 
-  <h3>Títulos (escolha 1)</h3><ol><li><b>Agente de IA Que Marca Consulta Enquanto Você Dorme</b><br><span class="muted">Recomendado: cena clara e benefício.</span></li><li><b>Como Vender um Agente de IA Para Clínicas em 2027</b><br><span class="muted">Busca + nicho.</span></li><li><b>Criei uma Recepcionista de IA Para Clínica</b><br><span class="muted">Só depois de gravar o teste.</span></li><li><b>Thumb A: 22h E MARCOU</b><br><span class="muted">Celular com conversa + lua + rosto.</span></li><li><b>Thumb B: SEM RECEPÇÃO?</b><br><span class="muted">Balcão vazio e notificação de consulta.</span></li></ol><h3>Descrição <button class="btn copy" data-copy="desc">Copiar</button></h3><pre id="desc"></pre><p class="muted">Capítulos estimados pela fala (155 palavras/min). Ajuste pelos tempos reais depois da edição.</p><h3>Comentário fixado <button class="btn copy" data-copy="pin">Copiar</button></h3><pre id="pin"></pre><table id="fontes" style="display:none"></table><div class="warn"><b>Antes de gravar:</b> Conversa e clínica de exemplo, nunca paciente ou cliente real.</div><h3>Atalhos do teleprompter</h3>
+  <h3>Títulos (escolha 1)</h3><ol><li><b>Agente de IA Que Marca Consulta Enquanto Você Dorme</b><br><span class="muted">Recomendado.</span></li><li><b>Só 18% da Saúde Usa IA: Como Vender Para Clínicas</b><br><span class="muted">Dado + negócio.</span></li><li><b>Como Criar um Agente de IA Para Clínica no WhatsApp</b><br><span class="muted">Busca.</span></li><li><b>Thumb A: 22h E MARCOU</b><br><span class="muted">Conversa + lua + rosto.</span></li><li><b>Thumb B: SÓ 18%</b><br><span class="muted">Número + rosto.</span></li></ol><h3>Descrição <button class="btn copy" data-copy="desc">Copiar</button></h3><pre id="desc"></pre><p class="muted">Capítulos estimados pela fala (155 palavras/min). Ajuste pelos tempos reais depois da edição.</p><h3>Comentário fixado <button class="btn copy" data-copy="pin">Copiar</button></h3><pre id="pin"></pre><table id="fontes" style="display:none"></table><div class="warn"><b>Antes de gravar:</b> A parte de reflexão é opinião escrita por mim: fale só o que você concorda. Rode cada demonstração antes de gravar; nada disso foi testado. Clínica e pacientes de exemplo.</div><h3>Atalhos do teleprompter</h3>
   <p class="muted">Espaço: rolar/pausar · ↑ ↓ velocidade · = − fonte · ← → capítulo anterior/próximo · 1–9 pula pro capítulo · C marcações · M espelho · L capítulos · G linha de leitura · P pacote · Home volta ao início</p>
 </div></div>
 
@@ -135,118 +135,130 @@ const D = {};
 
 const R = [
  {
-  "cap": "22h, clínica fechada",
-  "goal": "Cena. Simulação marcada como exemplo.",
+  "cap": "22h14",
+  "goal": "Cena de exemplo.",
   "it": [
    [
     "c",
     "tela",
-    "0:00 · SIMULAÇÃO (selo EXEMPLO) · 22:14, paciente: “vocês fazem clareamento?” → resposta na hora → horário marcado"
+    "0:00 · SIMULAÇÃO (selo EXEMPLO) · 22:14 “vocês fazem clareamento?” → resposta → horário marcado"
    ],
    [
     "s",
-    "Dez e quatorze da noite. A clínica fechada, e alguém querendo marcar um clareamento."
+    "Dez e quatorze da noite. Clínica fechada, e alguém querendo marcar um clareamento."
    ],
    [
     "s",
-    "Sem resposta, essa pessoa manda mensagem pra <em>clínica do lado</em>. Com esse agente, ela vai dormir com horário marcado."
-   ],
-   [
-    "s",
-    "Vou te mostrar como montar, e a pergunta que ele <em>nunca</em> pode responder."
+    "Hoje eu te mostro como montar esse agente, o teste que eu faria antes de vender, e a pergunta que ele <em>nunca</em> pode responder."
    ]
   ]
  },
  {
-  "cap": "Por que clínica",
-  "goal": "Nicho específico = venda mais fácil.",
+  "cap": "O atraso é a oportunidade",
+  "goal": "Dados.",
   "it": [
    [
     "s",
-    "Escolhi clínica de propósito. Agente pra “qualquer empresa” ninguém compra. Agente que <em>enche a agenda do dentista</em>, o dentista entende."
+    "A pesquisa TIC Saúde ouviu mais de três mil gestores. Em 2025, só <em>dezoito por cento</em> dos estabelecimentos de saúde usavam alguma IA."
    ],
    [
     "c",
     "tela",
-    "CARD · 82% dos pequenos negócios vendem principalmente pelo WhatsApp · Sebrae, Pulso dos Pequenos Negócios 12ª ed., 2026"
+    "CARD · 18% usam IA · 3.270 gestores, fev–nov/2025 · Cetic.br, TIC Saúde 2025"
    ],
    [
     "s",
-    "E a conversa já acontece no WhatsApp. O Sebrae mostra que ele é o principal canal de venda de oitenta e dois por cento dos pequenos negócios."
+    "E só <em>trinta e quatro por cento</em> ofereciam agendamento de consulta pela internet."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · 34% oferecem agendamento online de consultas · mesma pesquisa"
+   ],
+   [
+    "s",
+    "Enquanto isso, segundo o Sebrae, o WhatsApp é o principal canal de venda de oitenta e dois por cento dos pequenos negócios."
+   ],
+   [
+    "c",
+    "tela",
+    "CARD · 82% vendem principalmente pelo WhatsApp · Sebrae, 2026"
+   ],
+   [
+    "s",
+    "O paciente está no celular. A clínica, muitas vezes, está no telefone fixo."
    ]
   ]
  },
  {
-  "cap": "A ficha da recepcionista",
-  "goal": "1ª peça: o conhecimento. Analogia do primeiro dia.",
+  "cap": "A tese",
+  "goal": "Três níveis.",
   "it": [
    [
     "c",
-    "lt",
-    "PASSO 1 · A FICHA"
-   ],
-   [
-    "s",
-    "Imagina uma recepcionista no <em>primeiro dia</em>. O que você entrega pra ela? Uma folha: serviços, horários, endereço, convênios, e o que ela não sabe responder."
-   ],
-   [
-    "c",
     "tela",
-    "GRAVAÇÃO · documento de exemplo sendo preenchido"
+    "CARD · 1 RESPONDE · 2 MARCA · 3 CUIDA DA AGENDA"
    ],
    [
     "s",
-    "Essa folha é o cérebro da operação. Folha ruim, atendimento ruim."
+    "Robô de menu só <em>responde</em>: digite um, digite dois. Um agente <em>marca</em>. E o bom <em>cuida da agenda</em>: confirma, remarca, chama a lista de espera quando alguém cancela e lembra quem sumiu."
+   ],
+   [
+    "s",
+    "É no terceiro nível que o dono enxerga dinheiro, porque cadeira vazia não volta."
    ]
   ]
  },
  {
-  "cap": "As regras de conversa",
-  "goal": "2ª peça, com o pedido na tela.",
+  "cap": "A ficha e as regras",
+  "goal": "Construção.",
   "it": [
    [
-    "c",
-    "lt",
-    "PASSO 2 · AS REGRAS"
+    "s",
+    "Começa pela folha que você daria pra uma recepcionista no primeiro dia: serviços, horários, endereço, convênios."
    ],
    [
     "c",
     "tela",
-    "PEDIDO NA TELA: “Você é a recepção. Responda curto. Uma pergunta por vez. Só use o que está na ficha. Ofereça dois horários. Não sabe? Chame a equipe.”"
+    "PEDIDO 1 · “Leia o site desta clínica de EXEMPLO, monte a ficha da recepção e liste o que está faltando pra responder um paciente.”"
    ],
    [
     "s",
-    "Curto, uma pergunta por vez, e sempre terminando em <em>dois horários</em>. “Quinta às dez ou sexta às quinze?” é mais fácil de responder do que “quando você pode?”."
+    "Repara: ele monta e já me mostra os <em>buracos</em>. Essa lista é a minha primeira reunião com o dono."
+   ],
+   [
+    "c",
+    "tela",
+    "PEDIDO 2 · “Aja como recepção. Curto, uma pergunta por vez, só o que está na ficha, sempre dois horários. Dor, remédio ou exame: chame a equipe.”"
    ]
   ]
  },
  {
-  "cap": "Testando",
-  "goal": "Demo: você faz o paciente difícil.",
+  "cap": "A prova de fogo",
+  "goal": "Uma IA testando a outra.",
   "it": [
    [
     "c",
-    "lt",
-    "PASSO 3 · SEJA O PACIENTE CHATO"
-   ],
-   [
-    "c",
     "tela",
-    "GRAVAÇÃO · testar no Claude: preço, pressa, reclamação, pergunta médica"
+    "PEDIDO 3 · “Agora simule 10 pacientes difíceis: o apressado, o que pede desconto, o com dor, o que some e volta, o bravo. Dê nota pra cada resposta e reescreva a regra que falhou.”"
    ],
    [
     "s",
-    "Antes de ligar em qualquer número, você finge ser o paciente mais chato do mundo. Pede desconto, reclama, some e volta."
+    "Antes de um paciente de verdade, o agente passa por <em>dez de mentira</em>. E o Claude dá a nota."
    ],
    [
     "s",
-    "Passou? Aí conecta no WhatsApp oficial e na agenda."
+    "[MOSTRE UMA RESPOSTA QUE FALHOU E O CONSERTO]"
+   ],
+   [
+    "s",
+    "Passou? Aí sim: WhatsApp oficial e agenda."
    ]
   ]
  },
  {
   "cap": "O que ele nunca responde",
-  "goal": "Fecha o open loop.",
+  "goal": "Fecha o loop.",
   "it": [
    [
     "c",
@@ -255,30 +267,53 @@ const R = [
    ],
    [
     "s",
-    "A pergunta proibida: <em>“estou com dor, o que eu tomo?”</em>"
-   ],
-   [
-    "s",
-    "Remédio, diagnóstico, resultado de exame: ele não responde. Passa pra equipe na hora, e em urgência orienta a procurar atendimento."
+    "A pergunta proibida: <em>“estou com dor, o que eu tomo?”</em> Sem remédio, sem diagnóstico. Passa pra equipe, e em urgência orienta a procurar atendimento."
    ],
    [
     "c",
     "tela",
-    "CARD · LGPD: dado de saúde é dado pessoal sensível (art. 5º, II) · planalto.gov.br"
+    "CARD · LGPD, art. 5º, II: dado de saúde é dado pessoal sensível · planalto.gov.br"
    ],
    [
     "s",
-    "E cuidado dobrado com o que ele guarda, porque dado de saúde a lei trata como <em>sensível</em>."
+    "E o que o paciente conta é dado sensível pela lei. Guarda só o necessário."
+   ]
+  ]
+ },
+ {
+  "cap": "Para onde vamos",
+  "goal": "Reflexão.",
+  "it": [
+   [
+    "c",
+    "corte",
+    "ROSTO · câmera fechada, sem música"
+   ],
+   [
+    "s",
+    "Eu não acho que a recepcionista some. Eu acho que muda o trabalho dela."
+   ],
+   [
+    "s",
+    "Se a máquina responde “quanto custa” cem vezes, sobra tempo pra olhar no olho de quem chegou nervoso."
+   ],
+   [
+    "s",
+    "A tecnologia que vale a pena é a que deixa o atendimento <em>mais humano</em>, não a que esconde o humano atrás de um menu."
+   ],
+   [
+    "s",
+    "Você prefere ser atendido por uma IA na hora, ou por uma pessoa amanhã? Me conta."
    ]
   ]
  },
  {
   "cap": "Vendendo",
-  "goal": "Oferta com demonstração.",
+  "goal": "Demonstração + Start + ponte.",
   "it": [
    [
     "s",
-    "Pra vender: monta a ficha com o que está no site da clínica e manda o dono conversar com o agente. Às dez da noite, de preferência."
+    "Pra vender: monta a ficha com o site da clínica e manda o dono conversar com o agente. Às dez da noite."
    ],
    [
     "c",
@@ -287,20 +322,11 @@ const R = [
    ],
    [
     "s",
-    "Nos meus projetos, a implantação costuma ficar entre <em>cinco e dez mil</em>, mais mil a três mil por mês."
-   ],
-   [
-    "c",
-    "corte",
-    "ROSTO · tom pessoal"
+    "Nos meus projetos de IA, a implantação costuma ficar entre cinco e dez mil, mais mil a três mil por mês."
    ],
    [
     "s",
-    "Se você quer vender isso e não quer fazer sozinho, eu criei a <em>Demanda Start</em>: aulas de como criar, vender e entregar agentes de IA, comunidade e materiais prontos."
-   ],
-   [
-    "s",
-    "É um ano de acesso, em até doze vezes de <em>noventa e nove e cinquenta e oito</em>. O link está aqui embaixo."
+    "Pra não fazer isso sozinho, eu criei a <em>Demanda Start</em>: aulas, comunidade e materiais pra criar, vender e entregar agentes de IA. Um ano de acesso, em até doze vezes de <em>noventa e nove e cinquenta e oito</em>."
    ],
    [
     "c",
@@ -314,12 +340,12 @@ const R = [
    ],
    [
     "s",
-    "Marcou a consulta. Agora, e se você pudesse <em>falar</em> com uma IA e ela organizar o seu próprio dia? É o Jarvis, neste vídeo."
+    "Esse agente cuida da agenda da clínica. E se uma IA cuidasse da <em>sua</em>? É o Jarvis, neste vídeo."
    ],
    [
     "c",
     "tela",
-    "END CARD · próximo vídeo por 15 s [link]"
+    "END CARD · 15 s [link]"
    ]
   ]
  }
@@ -359,9 +385,14 @@ const SKILL="https://demandainfinita.com/skill/", CAL="https://cal.com/igor-migu
 const chapters = R.map((b,i)=>`${i===0?"00:00":fmt(starts[i]).padStart(5,"0")} ${b.cap}`).join("\n");
 const fontes = Object.entries(D).filter(([,d])=>d.url).map(([,d])=>`• ${d.big} — ${d.fonte}: ${d.url}`).join("\n");
 document.getElementById("desc").textContent =
-`Agente de IA para clínica no WhatsApp: a ficha, as regras, o teste e o que ele nunca pode responder.
+`Agente de IA para clínica: o cenário, três níveis, como testar com pacientes simulados e o que ele nunca pode responder.
 
 🚀 Demanda Start: https://demandainfinita.com/start
+
+FONTES
+• TIC Saúde 2025: https://cetic.br/pt/noticia/uso-de-inteligencia-artificial-avanca-na-saude-brasileira-mas-ainda-se-concentra-em-tarefas-operacionais/
+• Sebrae: https://agenciasebrae.com.br/dados/whatsapp-se-consolida-nas-vendas-on-line-enquanto-facebook-e-lojas-proprias-perdem-folego/
+• LGPD: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 
 CAPÍTULOS
 ${chapters}`;
